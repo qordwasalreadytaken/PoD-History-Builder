@@ -87524,27 +87524,27 @@
       "Vitality": 434,
       "Energy": 15,
       "BaseLife": 1582,
-      "Life": 1881,
+      "Life": 1905,
       "BaseMana": 153,
-      "Mana": 250,
+      "Mana": 262,
       "Gold": 0,
-      "Stashed": 46522
+      "Stashed": 208702
     },
     "Bonus": {
       "Strength": 31,
       "Dexterity": 69,
       "Vitality": 0,
       "Energy": 0,
-      "FireResistance": 159,
+      "FireResistance": 144,
       "MaximumFireResistance": 0,
-      "ColdResistance": 148,
+      "ColdResistance": 133,
       "MaximumColdResistance": 0,
-      "LightningResistance": 159,
+      "LightningResistance": 144,
       "MaximumLightningResistance": 0,
-      "PoisonResistance": 148,
+      "PoisonResistance": 133,
       "MaximumPoisonResistance": 0,
-      "MagicFind": 15,
-      "GoldFind": 0,
+      "MagicFind": 55,
+      "GoldFind": 156,
       "FasterCastRate": 0,
       "FasterHitRecovery": 32,
       "IncreasedAttackSpeed": 50,
@@ -87554,8 +87554,8 @@
       "DamageReduction": 0,
       "CooldownReduction": 0,
       "WeaponSetMain": {
-        "Strength": 0,
-        "Dexterity": 10,
+        "Strength": 8,
+        "Dexterity": 0,
         "Vitality": 0,
         "Energy": 0,
         "FireResistance": 8,
@@ -87570,7 +87570,7 @@
         "GoldFind": 0,
         "FasterCastRate": 0,
         "FasterHitRecovery": 0,
-        "IncreasedAttackSpeed": 10,
+        "IncreasedAttackSpeed": 45,
         "CrushingBlow": 0,
         "OpenWounds": 0,
         "DeadlyStrike": 0,
@@ -87764,40 +87764,6 @@
       },
       {
         "Quality": "Unique",
-        "ID": "3070632616",
-        "QualityCode": "q_unique",
-        "Title": "Silkweave",
-        "Tag": "Mesh Boots",
-        "TextTag": "Mesh Boots",
-        "Ethereal": "False",
-        "Enhanced": "True",
-        "Defense": "45",
-        "Durability": "16",
-        "DurabilityMaximum": "16",
-        "ItemLevel": "88",
-        "LevelReq": 36,
-        "SocketCount": "0",
-        "PropertyList": [
-          "\u00ffc1Corrupted",
-          "+30% Faster Run/Walk",
-          "+189% Enhanced Defense",
-          "+200 Defense vs. Missile",
-          "Increase Maximum Mana 10%",
-          "All Resistances +8",
-          "+5 to Mana after each Kill"
-        ],
-        "Position": {
-          "x": 9,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 2
-        },
-        "Worn": "boots"
-      },
-      {
-        "Quality": "Unique",
         "ID": "1592731158",
         "QualityCode": "q_unique",
         "Title": "The Cat's Eye",
@@ -87861,39 +87827,6 @@
       },
       {
         "Quality": "Unique",
-        "ID": "3566718313",
-        "QualityCode": "q_unique",
-        "Title": "Raven Frost",
-        "Tag": "Ring",
-        "TextTag": "ring",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "0",
-        "ItemLevel": "88",
-        "LevelReq": 45,
-        "SocketCount": "0",
-        "PropertyList": [
-          "\u00ffc1Corrupted",
-          "+10% Faster Run/Walk",
-          "+199 to Attack Rating",
-          "Adds 15-45 cold damage",
-          "+20 to Dexterity",
-          "+40 to Mana",
-          "Cold Absorb 20%",
-          "Cannot Be Frozen"
-        ],
-        "Position": {
-          "x": 7,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": "ring2"
-      },
-      {
-        "Quality": "Unique",
         "ID": "3166640607",
         "QualityCode": "q_unique",
         "Title": "Valkyrie Wing",
@@ -87925,6 +87858,73 @@
           "invwidth": 2
         },
         "Worn": "helmet"
+      },
+      {
+        "Quality": "Unique",
+        "ID": "3070632616",
+        "QualityCode": "q_unique",
+        "Title": "Silkweave",
+        "Tag": "Mesh Boots",
+        "TextTag": "Mesh Boots",
+        "Ethereal": "False",
+        "Enhanced": "True",
+        "Defense": "45",
+        "Durability": "16",
+        "DurabilityMaximum": "16",
+        "ItemLevel": "88",
+        "LevelReq": 36,
+        "SocketCount": "0",
+        "PropertyList": [
+          "\u00ffc1Corrupted",
+          "+30% Faster Run/Walk",
+          "+189% Enhanced Defense",
+          "+200 Defense vs. Missile",
+          "Increase Maximum Mana 10%",
+          "All Resistances +8",
+          "+5 to Mana after each Kill"
+        ],
+        "Position": {
+          "x": 9,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 2,
+          "invwidth": 2
+        },
+        "Worn": "boots"
+      },
+      {
+        "Quality": "Unique",
+        "ID": "3566718313",
+        "QualityCode": "q_unique",
+        "Title": "Raven Frost",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "88",
+        "LevelReq": 45,
+        "SocketCount": "0",
+        "PropertyList": [
+          "\u00ffc1Corrupted",
+          "+10% Faster Run/Walk",
+          "+199 to Attack Rating",
+          "Adds 15-45 cold damage",
+          "+20 to Dexterity",
+          "+40 to Mana",
+          "Cold Absorb 20%",
+          "Cannot Be Frozen"
+        ],
+        "Position": {
+          "x": 7,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": "ring2"
       },
       {
         "Quality": "Superior",
@@ -88102,21 +88102,19 @@
         "Worn": "sweapon2"
       },
       {
-        "Quality": "Superior",
-        "ID": "2090532799",
+        "Quality": "Normal",
+        "ID": "676333221",
         "QualityCode": "q_runeword",
-        "Title": "Harmony",
-        "Tag": "Matriarchal Bow",
-        "TextTag": "Matriarchal Bow",
-        "RuneTag": "TirIthSolKo",
+        "Title": "Edge",
+        "Tag": "Short Bow",
+        "TextTag": "Short Bow",
+        "RuneTag": "TirTalAmn",
         "Ethereal": "False",
-        "Enhanced": "True",
-        "DamageMinimum": "82",
-        "DamageMaximum": "180",
-        "ThrowDamageMinimum": "9",
-        "ThrowDamageMaximum": "9",
-        "ItemLevel": "88",
-        "LevelReq": 39,
+        "Enhanced": "False",
+        "DamageMinimum": "1",
+        "DamageMaximum": "4",
+        "ItemLevel": "5",
+        "LevelReq": 25,
         "Sockets": [
           {
             "Quality": "Unknown",
@@ -88147,16 +88145,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Ith Rune",
-            "Tag": "Ith Rune",
-            "TextTag": "Ith Rune",
+            "Title": "Tal Rune",
+            "Tag": "Tal Rune",
+            "TextTag": "Tal Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 15,
+            "LevelReq": 17,
             "SocketCount": "0",
             "PropertyList": [
-              "+9 to Maximum Damage"
+              "+75 poison damage over 5 seconds"
             ],
             "Position": {
               "x": 1,
@@ -88172,16 +88170,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Sol Rune",
-            "Tag": "Sol Rune",
-            "TextTag": "Sol Rune",
+            "Title": "Amn Rune",
+            "Tag": "Amn Rune",
+            "TextTag": "Amn Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 27,
+            "LevelReq": 25,
             "SocketCount": "0",
             "PropertyList": [
-              "+9 to Minimum Damage"
+              "7% Life stolen per hit"
             ],
             "Position": {
               "x": 2,
@@ -88192,58 +88190,28 @@
               "invwidth": 1
             },
             "Worn": ""
-          },
-          {
-            "Quality": "Unknown",
-            "ID": "0",
-            "QualityCode": "",
-            "Title": "Ko Rune",
-            "Tag": "Ko Rune",
-            "TextTag": "Ko Rune",
-            "Ethereal": "False",
-            "Enhanced": "False",
-            "ItemLevel": "0",
-            "LevelReq": 39,
-            "SocketCount": "0",
-            "PropertyList": [
-              "+10 to Dexterity"
-            ],
-            "Position": {
-              "x": 3,
-              "y": 0
-            },
-            "Size": {
-              "invheight": 1,
-              "invwidth": 1
-            },
-            "Worn": ""
           }
         ],
-        "SocketCount": "4",
+        "SocketCount": "3",
         "PropertyList": [
-          "Level 10 Vigor Aura When Equipped",
-          "+3 to Bow and Crossbow Skills (Amazon Only)",
-          "+265% Enhanced Damage",
-          "+9 to Minimum Damage",
-          "+9 to Maximum Damage",
-          "+93 to Attack Rating (Based on Character Level)",
-          "Adds 55-160 Fire damage",
-          "Adds 55-160 Lightning damage",
-          "Adds 55-160 cold damage",
-          "+2 to Valkyrie",
-          "+10 to Dexterity",
-          "Regenerate Mana 20%",
+          "Level 15 Precision Aura When Equipped",
+          "+35% Increased Attack Speed",
+          "+350% Damage to Demons",
+          "+280% Damage to Undead",
+          "+75 poison damage over 5 seconds",
+          "7% Life stolen per hit",
+          "Prevent Monster Heal",
+          "+8 to all Attributes",
           "+2 to Mana after each Kill",
-          "+2 to Light Radius",
-          "Level 20 Revive (25/25 Charges)",
-          "Socketed (4)"
+          "Reduces all Vendor Prices 15%",
+          "Socketed (3)"
         ],
         "Position": {
           "x": 4,
           "y": 0
         },
         "Size": {
-          "invheight": 4,
+          "invheight": 3,
           "invwidth": 2
         },
         "Worn": "weapon1"
@@ -88837,61 +88805,6 @@
       },
       {
         "Quality": "Magic",
-        "ID": "2395046362",
-        "QualityCode": "q_magic",
-        "Title": "Shimmering Grand Charm",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "0",
-        "ItemLevel": "88",
-        "LevelReq": 27,
-        "SocketCount": "0",
-        "PropertyList": [
-          "All Resistances +15"
-        ],
-        "Position": {
-          "x": 7,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "3870754786",
-        "QualityCode": "q_magic",
-        "Title": "Steel Tiara of Absorption",
-        "Tag": "Tiara",
-        "TextTag": "Tiara",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "Defense": "42",
-        "Durability": "25",
-        "DurabilityMaximum": "25",
-        "ItemLevel": "95",
-        "LevelReq": 52,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+56 to Attack Rating",
-          "Physical Damage Taken Reduced by 3"
-        ],
-        "Position": {
-          "x": 8,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 2
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
         "ID": "161710878",
         "QualityCode": "q_magic",
         "Title": "Amulet of the Colossus",
@@ -88909,58 +88822,6 @@
         "Position": {
           "x": 9,
           "y": 3
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "3799920950",
-        "QualityCode": "q_magic",
-        "Title": "Amulet of the Wraith",
-        "Tag": "Amulet",
-        "TextTag": "amulet",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "93",
-        "LevelReq": 40,
-        "SocketCount": "0",
-        "PropertyList": [
-          "5% Mana stolen per hit"
-        ],
-        "Position": {
-          "x": 9,
-          "y": 4
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "2288308483",
-        "QualityCode": "q_magic",
-        "Title": "Amulet of the Apprentice",
-        "Tag": "Amulet",
-        "TextTag": "amulet",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "93",
-        "LevelReq": 3,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+10% Faster Cast Rate"
-        ],
-        "Position": {
-          "x": 8,
-          "y": 4
         },
         "Size": {
           "invheight": 1,
@@ -89025,74 +88886,23 @@
       },
       {
         "Quality": "Magic",
-        "ID": "500051540",
+        "ID": "3095771454",
         "QualityCode": "q_magic",
-        "Title": "Amulet of Regeneration",
-        "Tag": "Amulet",
-        "TextTag": "amulet",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "92",
-        "LevelReq": 7,
-        "SocketCount": "0",
-        "PropertyList": [
-          "Replenish Life 3 per second"
-        ],
-        "Position": {
-          "x": 7,
-          "y": 4
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "1056664644",
-        "QualityCode": "q_magic",
-        "Title": "Amulet of Life Everlasting",
-        "Tag": "Amulet",
-        "TextTag": "amulet",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "95",
-        "LevelReq": 37,
-        "SocketCount": "0",
-        "PropertyList": [
-          "Physical Damage Taken Reduced by 12"
-        ],
-        "Position": {
-          "x": 7,
-          "y": 3
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "2761856952",
-        "QualityCode": "q_magic",
-        "Title": "Amulet of Thawing",
+        "Title": "Dragon's Amulet of Warding",
         "Tag": "Amulet",
         "TextTag": "amulet",
         "Ethereal": "False",
         "Enhanced": "False",
         "AlternateGraphics": "0",
-        "ItemLevel": "93",
-        "LevelReq": 7,
+        "ItemLevel": "97",
+        "LevelReq": 18,
         "SocketCount": "0",
         "PropertyList": [
-          "Half Freeze Duration"
+          "+39 to Mana",
+          "Magic & Elemental Damage Taken Reduced by 1"
         ],
         "Position": {
-          "x": 7,
+          "x": 9,
           "y": 2
         },
         "Size": {
@@ -89119,8 +88929,138 @@
           "+10 to Mana"
         ],
         "Position": {
-          "x": 7,
+          "x": 9,
           "y": 1
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "1056664644",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of Life Everlasting",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "95",
+        "LevelReq": 37,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Physical Damage Taken Reduced by 12"
+        ],
+        "Position": {
+          "x": 8,
+          "y": 1
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "500051540",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of Regeneration",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "92",
+        "LevelReq": 7,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Replenish Life 3 per second"
+        ],
+        "Position": {
+          "x": 6,
+          "y": 8
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2288308483",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of the Apprentice",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "93",
+        "LevelReq": 3,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+10% Faster Cast Rate"
+        ],
+        "Position": {
+          "x": 9,
+          "y": 8
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3799920950",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of the Wraith",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "93",
+        "LevelReq": 40,
+        "SocketCount": "0",
+        "PropertyList": [
+          "5% Mana stolen per hit"
+        ],
+        "Position": {
+          "x": 2,
+          "y": 8
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2761856952",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of Thawing",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "93",
+        "LevelReq": 7,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Half Freeze Duration"
+        ],
+        "Position": {
+          "x": 9,
+          "y": 4
         },
         "Size": {
           "invheight": 1,
@@ -89145,6 +89085,400 @@
           "+24 to Dexterity"
         ],
         "Position": {
+          "x": 8,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "1657700270",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of the Mind",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "97",
+        "LevelReq": 3,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+4 to Energy"
+        ],
+        "Position": {
+          "x": 9,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2342143876",
+        "QualityCode": "q_magic",
+        "Title": "Ring of Chain Lightning",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "3",
+        "ItemLevel": "95",
+        "LevelReq": 33,
+        "SocketCount": "0",
+        "PropertyList": [
+          "8% Chance to cast level 5 Chain Lightning on attack"
+        ],
+        "Position": {
+          "x": 8,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3664603467",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of the Giant",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "88",
+        "LevelReq": 34,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+15 to Strength"
+        ],
+        "Position": {
+          "x": 7,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "617032992",
+        "QualityCode": "q_magic",
+        "Title": "Ring of Regrowth",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "4",
+        "ItemLevel": "93",
+        "LevelReq": 41,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Replenish Life 8 per second"
+        ],
+        "Position": {
+          "x": 7,
+          "y": 3
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "4191471532",
+        "QualityCode": "q_magic",
+        "Title": "Drake's Amulet",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "92",
+        "LevelReq": 15,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+30 to Mana"
+        ],
+        "Position": {
+          "x": 7,
+          "y": 2
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "1573356392",
+        "QualityCode": "q_magic",
+        "Title": "Ring of the Mind",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "92",
+        "LevelReq": 9,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+6 to Energy"
+        ],
+        "Position": {
+          "x": 6,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2046760510",
+        "QualityCode": "q_magic",
+        "Title": "Shimmering Amulet",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "90",
+        "LevelReq": 6,
+        "SocketCount": "0",
+        "PropertyList": [
+          "All Resistances +7"
+        ],
+        "Position": {
+          "x": 6,
+          "y": 3
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2593150892",
+        "QualityCode": "q_magic",
+        "Title": "Iron Ring",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "88",
+        "LevelReq": 3,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+25 to Attack Rating"
+        ],
+        "Position": {
+          "x": 6,
+          "y": 2
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2751103650",
+        "QualityCode": "q_magic",
+        "Title": "Felicitous Ring of Remedy",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "95",
+        "LevelReq": 5,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Poison Length Reduced by 25%",
+          "10% Better Chance of Getting Magic Items"
+        ],
+        "Position": {
+          "x": 5,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2589536185",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of Perfection",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "95",
+        "LevelReq": 51,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+17 to Dexterity"
+        ],
+        "Position": {
+          "x": 5,
+          "y": 3
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "4122026945",
+        "QualityCode": "q_magic",
+        "Title": "Triumphant Ring of Chain Lightning",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "89",
+        "LevelReq": 33,
+        "SocketCount": "0",
+        "PropertyList": [
+          "8% Chance to cast level 5 Chain Lightning on attack",
+          "+1 to Mana after each Kill"
+        ],
+        "Position": {
+          "x": 5,
+          "y": 2
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3625992994",
+        "QualityCode": "q_magic",
+        "Title": "Chromatic Amulet",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "97",
+        "LevelReq": 41,
+        "SocketCount": "0",
+        "PropertyList": [
+          "All Resistances +22"
+        ],
+        "Position": {
+          "x": 5,
+          "y": 1
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2340270012",
+        "QualityCode": "q_magic",
+        "Title": "Jade Ring of Flame",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "3",
+        "ItemLevel": "88",
+        "LevelReq": 30,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Adds 1-5 Fire damage",
+          "Poison Resist +29%"
+        ],
+        "Position": {
+          "x": 5,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3900446291",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of Charged Bolt",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "93",
+        "LevelReq": 19,
+        "SocketCount": "0",
+        "PropertyList": [
+          "14% Chance to cast level 5 Charged Bolt when struck"
+        ],
+        "Position": {
+          "x": 7,
+          "y": 1
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3631166470",
+        "QualityCode": "q_magic",
+        "Title": "Steel Ring of Warding",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "92",
+        "LevelReq": 6,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+49 to Attack Rating",
+          "Magic & Elemental Damage Taken Reduced by 1"
+        ],
+        "Position": {
           "x": 7,
           "y": 0
         },
@@ -89156,22 +89490,234 @@
       },
       {
         "Quality": "Magic",
-        "ID": "3805864690",
+        "ID": "1157703106",
         "QualityCode": "q_magic",
-        "Title": "Chromatic Amulet of Life Everlasting",
+        "Title": "Magekiller's Amulet of the Lamprey",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "91",
+        "LevelReq": 73,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+1 to Assassin Skill Levels",
+          "6% Life stolen per hit"
+        ],
+        "Position": {
+          "x": 6,
+          "y": 1
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3401084110",
+        "QualityCode": "q_magic",
+        "Title": "Coral Ring",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "92",
+        "LevelReq": 13,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Lightning Resist +26%"
+        ],
+        "Position": {
+          "x": 6,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3746951380",
+        "QualityCode": "q_magic",
+        "Title": "Coral Amulet of Negation",
         "Tag": "Amulet",
         "TextTag": "amulet",
         "Ethereal": "False",
         "Enhanced": "False",
         "AlternateGraphics": "2",
-        "ItemLevel": "88",
-        "LevelReq": 41,
+        "ItemLevel": "91",
+        "LevelReq": 35,
         "SocketCount": "0",
         "PropertyList": [
-          "\u00ffc1Corrupted",
-          "All Resistances +30",
-          "Physical Damage Taken Reduced by 12",
-          "10% Better Chance of Getting Magic Items"
+          "Lightning Resist +23%",
+          "Magic & Elemental Damage Taken Reduced by 5"
+        ],
+        "Position": {
+          "x": 4,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "609671023",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of the Titan",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "91",
+        "LevelReq": 50,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+17 to Strength"
+        ],
+        "Position": {
+          "x": 4,
+          "y": 3
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "717334597",
+        "QualityCode": "q_magic",
+        "Title": "Cobalt Ring of Worth",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "90",
+        "LevelReq": 13,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+2 to Minimum Damage",
+          "Cold Resist +26%"
+        ],
+        "Position": {
+          "x": 4,
+          "y": 2
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Unique",
+        "ID": "452684325",
+        "QualityCode": "q_unique",
+        "Title": "Gheed's Fortune",
+        "Tag": "Grand Charm",
+        "TextTag": "Charm Large",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "87",
+        "LevelReq": 62,
+        "SocketCount": "0",
+        "PropertyList": [
+          "156% Extra Gold from Monsters",
+          "Reduces all Vendor Prices 13%",
+          "40% Better Chance of Getting Magic Items"
+        ],
+        "Position": {
+          "x": 7,
+          "y": 5
+        },
+        "Size": {
+          "invheight": 3,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2678484395",
+        "QualityCode": "q_magic",
+        "Title": "Cobalt Ring of the Ox",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "4",
+        "ItemLevel": "92",
+        "LevelReq": 30,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+6 to Strength",
+          "Cold Resist +25%"
+        ],
+        "Position": {
+          "x": 4,
+          "y": 1
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3467492841",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of Warding",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "91",
+        "LevelReq": 5,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Magic & Elemental Damage Taken Reduced by 1"
+        ],
+        "Position": {
+          "x": 4,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3380959698",
+        "QualityCode": "q_magic",
+        "Title": "Wyrm's Ring of the Apprentice",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "95",
+        "LevelReq": 22,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+10% Faster Cast Rate",
+          "+42 to Mana"
         ],
         "Position": {
           "x": 1,
@@ -89185,24 +89731,184 @@
       },
       {
         "Quality": "Magic",
-        "ID": "3095771454",
+        "ID": "1027388185",
         "QualityCode": "q_magic",
-        "Title": "Dragon's Amulet of Warding",
+        "Title": "Steel Ring of the Vampire",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "4",
+        "ItemLevel": "91",
+        "LevelReq": 74,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+46 to Attack Rating",
+          "6% Mana stolen per hit"
+        ],
+        "Position": {
+          "x": 3,
+          "y": 3
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "1300311943",
+        "QualityCode": "q_magic",
+        "Title": "Amber Amulet of Frost",
         "Tag": "Amulet",
         "TextTag": "amulet",
         "Ethereal": "False",
         "Enhanced": "False",
         "AlternateGraphics": "0",
-        "ItemLevel": "97",
-        "LevelReq": 18,
+        "ItemLevel": "90",
+        "LevelReq": 41,
         "SocketCount": "0",
         "PropertyList": [
-          "+39 to Mana",
-          "Magic & Elemental Damage Taken Reduced by 1"
+          "Adds 1-3 cold damage",
+          "Lightning Resist +31%"
         ],
         "Position": {
-          "x": 9,
+          "x": 3,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "1677709153",
+        "QualityCode": "q_magic",
+        "Title": "Lapis Amulet of Craftmanship",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "94",
+        "LevelReq": 9,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+1 to Maximum Damage",
+          "Cold Resist +18%"
+        ],
+        "Position": {
+          "x": 2,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "613808498",
+        "QualityCode": "q_magic",
+        "Title": "Wyrm's Ring",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "90",
+        "LevelReq": 22,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+49 to Mana"
+        ],
+        "Position": {
+          "x": 2,
+          "y": 3
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2573446301",
+        "QualityCode": "q_magic",
+        "Title": "Accursed Amulet of Performance",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "92",
+        "LevelReq": 73,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+3 to Curses (Necromancer Only)",
+          "+11 to Minimum Damage"
+        ],
+        "Position": {
+          "x": 3,
           "y": 2
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "1517880358",
+        "QualityCode": "q_magic",
+        "Title": "Silver Ring",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "92",
+        "LevelReq": 9,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+73 to Attack Rating"
+        ],
+        "Position": {
+          "x": 2,
+          "y": 2
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "387711196",
+        "QualityCode": "q_magic",
+        "Title": "Cobalt Amulet of Greed",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "95",
+        "LevelReq": 13,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Cold Resist +22%",
+          "29% Extra Gold from Monsters"
+        ],
+        "Position": {
+          "x": 3,
+          "y": 1
         },
         "Size": {
           "invheight": 1,
@@ -286326,27 +287032,27 @@
       "Vitality": 434,
       "Energy": 15,
       "BaseLife": 1582,
-      "Life": 1881,
+      "Life": 1905,
       "BaseMana": 153,
-      "Mana": 250,
+      "Mana": 262,
       "Gold": 0,
-      "Stashed": 46522
+      "Stashed": 208702
     },
     "Bonus": {
       "Strength": 31,
       "Dexterity": 69,
       "Vitality": 0,
       "Energy": 0,
-      "FireResistance": 159,
+      "FireResistance": 144,
       "MaximumFireResistance": 0,
-      "ColdResistance": 148,
+      "ColdResistance": 133,
       "MaximumColdResistance": 0,
-      "LightningResistance": 159,
+      "LightningResistance": 144,
       "MaximumLightningResistance": 0,
-      "PoisonResistance": 148,
+      "PoisonResistance": 133,
       "MaximumPoisonResistance": 0,
-      "MagicFind": 15,
-      "GoldFind": 0,
+      "MagicFind": 55,
+      "GoldFind": 156,
       "FasterCastRate": 0,
       "FasterHitRecovery": 32,
       "IncreasedAttackSpeed": 50,
@@ -286356,8 +287062,8 @@
       "DamageReduction": 0,
       "CooldownReduction": 0,
       "WeaponSetMain": {
-        "Strength": 0,
-        "Dexterity": 10,
+        "Strength": 8,
+        "Dexterity": 0,
         "Vitality": 0,
         "Energy": 0,
         "FireResistance": 8,
@@ -286372,7 +287078,7 @@
         "GoldFind": 0,
         "FasterCastRate": 0,
         "FasterHitRecovery": 0,
-        "IncreasedAttackSpeed": 10,
+        "IncreasedAttackSpeed": 45,
         "CrushingBlow": 0,
         "OpenWounds": 0,
         "DeadlyStrike": 0,
@@ -286566,40 +287272,6 @@
       },
       {
         "Quality": "Unique",
-        "ID": "3070632616",
-        "QualityCode": "q_unique",
-        "Title": "Silkweave",
-        "Tag": "Mesh Boots",
-        "TextTag": "Mesh Boots",
-        "Ethereal": "False",
-        "Enhanced": "True",
-        "Defense": "45",
-        "Durability": "16",
-        "DurabilityMaximum": "16",
-        "ItemLevel": "88",
-        "LevelReq": 36,
-        "SocketCount": "0",
-        "PropertyList": [
-          "\u00ffc1Corrupted",
-          "+30% Faster Run/Walk",
-          "+189% Enhanced Defense",
-          "+200 Defense vs. Missile",
-          "Increase Maximum Mana 10%",
-          "All Resistances +8",
-          "+5 to Mana after each Kill"
-        ],
-        "Position": {
-          "x": 9,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 2
-        },
-        "Worn": "boots"
-      },
-      {
-        "Quality": "Unique",
         "ID": "1592731158",
         "QualityCode": "q_unique",
         "Title": "The Cat's Eye",
@@ -286663,39 +287335,6 @@
       },
       {
         "Quality": "Unique",
-        "ID": "3566718313",
-        "QualityCode": "q_unique",
-        "Title": "Raven Frost",
-        "Tag": "Ring",
-        "TextTag": "ring",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "0",
-        "ItemLevel": "88",
-        "LevelReq": 45,
-        "SocketCount": "0",
-        "PropertyList": [
-          "\u00ffc1Corrupted",
-          "+10% Faster Run/Walk",
-          "+199 to Attack Rating",
-          "Adds 15-45 cold damage",
-          "+20 to Dexterity",
-          "+40 to Mana",
-          "Cold Absorb 20%",
-          "Cannot Be Frozen"
-        ],
-        "Position": {
-          "x": 7,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": "ring2"
-      },
-      {
-        "Quality": "Unique",
         "ID": "3166640607",
         "QualityCode": "q_unique",
         "Title": "Valkyrie Wing",
@@ -286727,6 +287366,73 @@
           "invwidth": 2
         },
         "Worn": "helmet"
+      },
+      {
+        "Quality": "Unique",
+        "ID": "3070632616",
+        "QualityCode": "q_unique",
+        "Title": "Silkweave",
+        "Tag": "Mesh Boots",
+        "TextTag": "Mesh Boots",
+        "Ethereal": "False",
+        "Enhanced": "True",
+        "Defense": "45",
+        "Durability": "16",
+        "DurabilityMaximum": "16",
+        "ItemLevel": "88",
+        "LevelReq": 36,
+        "SocketCount": "0",
+        "PropertyList": [
+          "\u00ffc1Corrupted",
+          "+30% Faster Run/Walk",
+          "+189% Enhanced Defense",
+          "+200 Defense vs. Missile",
+          "Increase Maximum Mana 10%",
+          "All Resistances +8",
+          "+5 to Mana after each Kill"
+        ],
+        "Position": {
+          "x": 9,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 2,
+          "invwidth": 2
+        },
+        "Worn": "boots"
+      },
+      {
+        "Quality": "Unique",
+        "ID": "3566718313",
+        "QualityCode": "q_unique",
+        "Title": "Raven Frost",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "88",
+        "LevelReq": 45,
+        "SocketCount": "0",
+        "PropertyList": [
+          "\u00ffc1Corrupted",
+          "+10% Faster Run/Walk",
+          "+199 to Attack Rating",
+          "Adds 15-45 cold damage",
+          "+20 to Dexterity",
+          "+40 to Mana",
+          "Cold Absorb 20%",
+          "Cannot Be Frozen"
+        ],
+        "Position": {
+          "x": 7,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": "ring2"
       },
       {
         "Quality": "Superior",
@@ -286904,21 +287610,19 @@
         "Worn": "sweapon2"
       },
       {
-        "Quality": "Superior",
-        "ID": "2090532799",
+        "Quality": "Normal",
+        "ID": "676333221",
         "QualityCode": "q_runeword",
-        "Title": "Harmony",
-        "Tag": "Matriarchal Bow",
-        "TextTag": "Matriarchal Bow",
-        "RuneTag": "TirIthSolKo",
+        "Title": "Edge",
+        "Tag": "Short Bow",
+        "TextTag": "Short Bow",
+        "RuneTag": "TirTalAmn",
         "Ethereal": "False",
-        "Enhanced": "True",
-        "DamageMinimum": "82",
-        "DamageMaximum": "180",
-        "ThrowDamageMinimum": "9",
-        "ThrowDamageMaximum": "9",
-        "ItemLevel": "88",
-        "LevelReq": 39,
+        "Enhanced": "False",
+        "DamageMinimum": "1",
+        "DamageMaximum": "4",
+        "ItemLevel": "5",
+        "LevelReq": 25,
         "Sockets": [
           {
             "Quality": "Unknown",
@@ -286949,16 +287653,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Ith Rune",
-            "Tag": "Ith Rune",
-            "TextTag": "Ith Rune",
+            "Title": "Tal Rune",
+            "Tag": "Tal Rune",
+            "TextTag": "Tal Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 15,
+            "LevelReq": 17,
             "SocketCount": "0",
             "PropertyList": [
-              "+9 to Maximum Damage"
+              "+75 poison damage over 5 seconds"
             ],
             "Position": {
               "x": 1,
@@ -286974,16 +287678,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Sol Rune",
-            "Tag": "Sol Rune",
-            "TextTag": "Sol Rune",
+            "Title": "Amn Rune",
+            "Tag": "Amn Rune",
+            "TextTag": "Amn Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 27,
+            "LevelReq": 25,
             "SocketCount": "0",
             "PropertyList": [
-              "+9 to Minimum Damage"
+              "7% Life stolen per hit"
             ],
             "Position": {
               "x": 2,
@@ -286994,58 +287698,28 @@
               "invwidth": 1
             },
             "Worn": ""
-          },
-          {
-            "Quality": "Unknown",
-            "ID": "0",
-            "QualityCode": "",
-            "Title": "Ko Rune",
-            "Tag": "Ko Rune",
-            "TextTag": "Ko Rune",
-            "Ethereal": "False",
-            "Enhanced": "False",
-            "ItemLevel": "0",
-            "LevelReq": 39,
-            "SocketCount": "0",
-            "PropertyList": [
-              "+10 to Dexterity"
-            ],
-            "Position": {
-              "x": 3,
-              "y": 0
-            },
-            "Size": {
-              "invheight": 1,
-              "invwidth": 1
-            },
-            "Worn": ""
           }
         ],
-        "SocketCount": "4",
+        "SocketCount": "3",
         "PropertyList": [
-          "Level 10 Vigor Aura When Equipped",
-          "+3 to Bow and Crossbow Skills (Amazon Only)",
-          "+265% Enhanced Damage",
-          "+9 to Minimum Damage",
-          "+9 to Maximum Damage",
-          "+93 to Attack Rating (Based on Character Level)",
-          "Adds 55-160 Fire damage",
-          "Adds 55-160 Lightning damage",
-          "Adds 55-160 cold damage",
-          "+2 to Valkyrie",
-          "+10 to Dexterity",
-          "Regenerate Mana 20%",
+          "Level 15 Precision Aura When Equipped",
+          "+35% Increased Attack Speed",
+          "+350% Damage to Demons",
+          "+280% Damage to Undead",
+          "+75 poison damage over 5 seconds",
+          "7% Life stolen per hit",
+          "Prevent Monster Heal",
+          "+8 to all Attributes",
           "+2 to Mana after each Kill",
-          "+2 to Light Radius",
-          "Level 20 Revive (25/25 Charges)",
-          "Socketed (4)"
+          "Reduces all Vendor Prices 15%",
+          "Socketed (3)"
         ],
         "Position": {
           "x": 4,
           "y": 0
         },
         "Size": {
-          "invheight": 4,
+          "invheight": 3,
           "invwidth": 2
         },
         "Worn": "weapon1"
@@ -287639,61 +288313,6 @@
       },
       {
         "Quality": "Magic",
-        "ID": "2395046362",
-        "QualityCode": "q_magic",
-        "Title": "Shimmering Grand Charm",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "0",
-        "ItemLevel": "88",
-        "LevelReq": 27,
-        "SocketCount": "0",
-        "PropertyList": [
-          "All Resistances +15"
-        ],
-        "Position": {
-          "x": 7,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "3870754786",
-        "QualityCode": "q_magic",
-        "Title": "Steel Tiara of Absorption",
-        "Tag": "Tiara",
-        "TextTag": "Tiara",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "Defense": "42",
-        "Durability": "25",
-        "DurabilityMaximum": "25",
-        "ItemLevel": "95",
-        "LevelReq": 52,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+56 to Attack Rating",
-          "Physical Damage Taken Reduced by 3"
-        ],
-        "Position": {
-          "x": 8,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 2
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
         "ID": "161710878",
         "QualityCode": "q_magic",
         "Title": "Amulet of the Colossus",
@@ -287711,58 +288330,6 @@
         "Position": {
           "x": 9,
           "y": 3
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "3799920950",
-        "QualityCode": "q_magic",
-        "Title": "Amulet of the Wraith",
-        "Tag": "Amulet",
-        "TextTag": "amulet",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "93",
-        "LevelReq": 40,
-        "SocketCount": "0",
-        "PropertyList": [
-          "5% Mana stolen per hit"
-        ],
-        "Position": {
-          "x": 9,
-          "y": 4
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "2288308483",
-        "QualityCode": "q_magic",
-        "Title": "Amulet of the Apprentice",
-        "Tag": "Amulet",
-        "TextTag": "amulet",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "93",
-        "LevelReq": 3,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+10% Faster Cast Rate"
-        ],
-        "Position": {
-          "x": 8,
-          "y": 4
         },
         "Size": {
           "invheight": 1,
@@ -287827,74 +288394,23 @@
       },
       {
         "Quality": "Magic",
-        "ID": "500051540",
+        "ID": "3095771454",
         "QualityCode": "q_magic",
-        "Title": "Amulet of Regeneration",
-        "Tag": "Amulet",
-        "TextTag": "amulet",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "92",
-        "LevelReq": 7,
-        "SocketCount": "0",
-        "PropertyList": [
-          "Replenish Life 3 per second"
-        ],
-        "Position": {
-          "x": 7,
-          "y": 4
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "1056664644",
-        "QualityCode": "q_magic",
-        "Title": "Amulet of Life Everlasting",
-        "Tag": "Amulet",
-        "TextTag": "amulet",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "95",
-        "LevelReq": 37,
-        "SocketCount": "0",
-        "PropertyList": [
-          "Physical Damage Taken Reduced by 12"
-        ],
-        "Position": {
-          "x": 7,
-          "y": 3
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "2761856952",
-        "QualityCode": "q_magic",
-        "Title": "Amulet of Thawing",
+        "Title": "Dragon's Amulet of Warding",
         "Tag": "Amulet",
         "TextTag": "amulet",
         "Ethereal": "False",
         "Enhanced": "False",
         "AlternateGraphics": "0",
-        "ItemLevel": "93",
-        "LevelReq": 7,
+        "ItemLevel": "97",
+        "LevelReq": 18,
         "SocketCount": "0",
         "PropertyList": [
-          "Half Freeze Duration"
+          "+39 to Mana",
+          "Magic & Elemental Damage Taken Reduced by 1"
         ],
         "Position": {
-          "x": 7,
+          "x": 9,
           "y": 2
         },
         "Size": {
@@ -287921,8 +288437,138 @@
           "+10 to Mana"
         ],
         "Position": {
-          "x": 7,
+          "x": 9,
           "y": 1
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "1056664644",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of Life Everlasting",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "95",
+        "LevelReq": 37,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Physical Damage Taken Reduced by 12"
+        ],
+        "Position": {
+          "x": 8,
+          "y": 1
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "500051540",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of Regeneration",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "92",
+        "LevelReq": 7,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Replenish Life 3 per second"
+        ],
+        "Position": {
+          "x": 6,
+          "y": 8
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2288308483",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of the Apprentice",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "93",
+        "LevelReq": 3,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+10% Faster Cast Rate"
+        ],
+        "Position": {
+          "x": 9,
+          "y": 8
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3799920950",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of the Wraith",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "93",
+        "LevelReq": 40,
+        "SocketCount": "0",
+        "PropertyList": [
+          "5% Mana stolen per hit"
+        ],
+        "Position": {
+          "x": 2,
+          "y": 8
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2761856952",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of Thawing",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "93",
+        "LevelReq": 7,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Half Freeze Duration"
+        ],
+        "Position": {
+          "x": 9,
+          "y": 4
         },
         "Size": {
           "invheight": 1,
@@ -287947,6 +288593,400 @@
           "+24 to Dexterity"
         ],
         "Position": {
+          "x": 8,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "1657700270",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of the Mind",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "97",
+        "LevelReq": 3,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+4 to Energy"
+        ],
+        "Position": {
+          "x": 9,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2342143876",
+        "QualityCode": "q_magic",
+        "Title": "Ring of Chain Lightning",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "3",
+        "ItemLevel": "95",
+        "LevelReq": 33,
+        "SocketCount": "0",
+        "PropertyList": [
+          "8% Chance to cast level 5 Chain Lightning on attack"
+        ],
+        "Position": {
+          "x": 8,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3664603467",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of the Giant",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "88",
+        "LevelReq": 34,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+15 to Strength"
+        ],
+        "Position": {
+          "x": 7,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "617032992",
+        "QualityCode": "q_magic",
+        "Title": "Ring of Regrowth",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "4",
+        "ItemLevel": "93",
+        "LevelReq": 41,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Replenish Life 8 per second"
+        ],
+        "Position": {
+          "x": 7,
+          "y": 3
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "4191471532",
+        "QualityCode": "q_magic",
+        "Title": "Drake's Amulet",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "92",
+        "LevelReq": 15,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+30 to Mana"
+        ],
+        "Position": {
+          "x": 7,
+          "y": 2
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "1573356392",
+        "QualityCode": "q_magic",
+        "Title": "Ring of the Mind",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "92",
+        "LevelReq": 9,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+6 to Energy"
+        ],
+        "Position": {
+          "x": 6,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2046760510",
+        "QualityCode": "q_magic",
+        "Title": "Shimmering Amulet",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "90",
+        "LevelReq": 6,
+        "SocketCount": "0",
+        "PropertyList": [
+          "All Resistances +7"
+        ],
+        "Position": {
+          "x": 6,
+          "y": 3
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2593150892",
+        "QualityCode": "q_magic",
+        "Title": "Iron Ring",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "88",
+        "LevelReq": 3,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+25 to Attack Rating"
+        ],
+        "Position": {
+          "x": 6,
+          "y": 2
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2751103650",
+        "QualityCode": "q_magic",
+        "Title": "Felicitous Ring of Remedy",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "95",
+        "LevelReq": 5,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Poison Length Reduced by 25%",
+          "10% Better Chance of Getting Magic Items"
+        ],
+        "Position": {
+          "x": 5,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2589536185",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of Perfection",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "95",
+        "LevelReq": 51,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+17 to Dexterity"
+        ],
+        "Position": {
+          "x": 5,
+          "y": 3
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "4122026945",
+        "QualityCode": "q_magic",
+        "Title": "Triumphant Ring of Chain Lightning",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "89",
+        "LevelReq": 33,
+        "SocketCount": "0",
+        "PropertyList": [
+          "8% Chance to cast level 5 Chain Lightning on attack",
+          "+1 to Mana after each Kill"
+        ],
+        "Position": {
+          "x": 5,
+          "y": 2
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3625992994",
+        "QualityCode": "q_magic",
+        "Title": "Chromatic Amulet",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "97",
+        "LevelReq": 41,
+        "SocketCount": "0",
+        "PropertyList": [
+          "All Resistances +22"
+        ],
+        "Position": {
+          "x": 5,
+          "y": 1
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2340270012",
+        "QualityCode": "q_magic",
+        "Title": "Jade Ring of Flame",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "3",
+        "ItemLevel": "88",
+        "LevelReq": 30,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Adds 1-5 Fire damage",
+          "Poison Resist +29%"
+        ],
+        "Position": {
+          "x": 5,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3900446291",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of Charged Bolt",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "93",
+        "LevelReq": 19,
+        "SocketCount": "0",
+        "PropertyList": [
+          "14% Chance to cast level 5 Charged Bolt when struck"
+        ],
+        "Position": {
+          "x": 7,
+          "y": 1
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3631166470",
+        "QualityCode": "q_magic",
+        "Title": "Steel Ring of Warding",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "92",
+        "LevelReq": 6,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+49 to Attack Rating",
+          "Magic & Elemental Damage Taken Reduced by 1"
+        ],
+        "Position": {
           "x": 7,
           "y": 0
         },
@@ -287958,22 +288998,234 @@
       },
       {
         "Quality": "Magic",
-        "ID": "3805864690",
+        "ID": "1157703106",
         "QualityCode": "q_magic",
-        "Title": "Chromatic Amulet of Life Everlasting",
+        "Title": "Magekiller's Amulet of the Lamprey",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "91",
+        "LevelReq": 73,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+1 to Assassin Skill Levels",
+          "6% Life stolen per hit"
+        ],
+        "Position": {
+          "x": 6,
+          "y": 1
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3401084110",
+        "QualityCode": "q_magic",
+        "Title": "Coral Ring",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "92",
+        "LevelReq": 13,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Lightning Resist +26%"
+        ],
+        "Position": {
+          "x": 6,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3746951380",
+        "QualityCode": "q_magic",
+        "Title": "Coral Amulet of Negation",
         "Tag": "Amulet",
         "TextTag": "amulet",
         "Ethereal": "False",
         "Enhanced": "False",
         "AlternateGraphics": "2",
-        "ItemLevel": "88",
-        "LevelReq": 41,
+        "ItemLevel": "91",
+        "LevelReq": 35,
         "SocketCount": "0",
         "PropertyList": [
-          "\u00ffc1Corrupted",
-          "All Resistances +30",
-          "Physical Damage Taken Reduced by 12",
-          "10% Better Chance of Getting Magic Items"
+          "Lightning Resist +23%",
+          "Magic & Elemental Damage Taken Reduced by 5"
+        ],
+        "Position": {
+          "x": 4,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "609671023",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of the Titan",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "91",
+        "LevelReq": 50,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+17 to Strength"
+        ],
+        "Position": {
+          "x": 4,
+          "y": 3
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "717334597",
+        "QualityCode": "q_magic",
+        "Title": "Cobalt Ring of Worth",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "90",
+        "LevelReq": 13,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+2 to Minimum Damage",
+          "Cold Resist +26%"
+        ],
+        "Position": {
+          "x": 4,
+          "y": 2
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Unique",
+        "ID": "452684325",
+        "QualityCode": "q_unique",
+        "Title": "Gheed's Fortune",
+        "Tag": "Grand Charm",
+        "TextTag": "Charm Large",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "87",
+        "LevelReq": 62,
+        "SocketCount": "0",
+        "PropertyList": [
+          "156% Extra Gold from Monsters",
+          "Reduces all Vendor Prices 13%",
+          "40% Better Chance of Getting Magic Items"
+        ],
+        "Position": {
+          "x": 7,
+          "y": 5
+        },
+        "Size": {
+          "invheight": 3,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2678484395",
+        "QualityCode": "q_magic",
+        "Title": "Cobalt Ring of the Ox",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "4",
+        "ItemLevel": "92",
+        "LevelReq": 30,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+6 to Strength",
+          "Cold Resist +25%"
+        ],
+        "Position": {
+          "x": 4,
+          "y": 1
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3467492841",
+        "QualityCode": "q_magic",
+        "Title": "Amulet of Warding",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "91",
+        "LevelReq": 5,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Magic & Elemental Damage Taken Reduced by 1"
+        ],
+        "Position": {
+          "x": 4,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3380959698",
+        "QualityCode": "q_magic",
+        "Title": "Wyrm's Ring of the Apprentice",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "95",
+        "LevelReq": 22,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+10% Faster Cast Rate",
+          "+42 to Mana"
         ],
         "Position": {
           "x": 1,
@@ -287987,24 +289239,184 @@
       },
       {
         "Quality": "Magic",
-        "ID": "3095771454",
+        "ID": "1027388185",
         "QualityCode": "q_magic",
-        "Title": "Dragon's Amulet of Warding",
+        "Title": "Steel Ring of the Vampire",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "4",
+        "ItemLevel": "91",
+        "LevelReq": 74,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+46 to Attack Rating",
+          "6% Mana stolen per hit"
+        ],
+        "Position": {
+          "x": 3,
+          "y": 3
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "1300311943",
+        "QualityCode": "q_magic",
+        "Title": "Amber Amulet of Frost",
         "Tag": "Amulet",
         "TextTag": "amulet",
         "Ethereal": "False",
         "Enhanced": "False",
         "AlternateGraphics": "0",
-        "ItemLevel": "97",
-        "LevelReq": 18,
+        "ItemLevel": "90",
+        "LevelReq": 41,
         "SocketCount": "0",
         "PropertyList": [
-          "+39 to Mana",
-          "Magic & Elemental Damage Taken Reduced by 1"
+          "Adds 1-3 cold damage",
+          "Lightning Resist +31%"
         ],
         "Position": {
-          "x": 9,
+          "x": 3,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "1677709153",
+        "QualityCode": "q_magic",
+        "Title": "Lapis Amulet of Craftmanship",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "94",
+        "LevelReq": 9,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+1 to Maximum Damage",
+          "Cold Resist +18%"
+        ],
+        "Position": {
+          "x": 2,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "613808498",
+        "QualityCode": "q_magic",
+        "Title": "Wyrm's Ring",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "90",
+        "LevelReq": 22,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+49 to Mana"
+        ],
+        "Position": {
+          "x": 2,
+          "y": 3
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2573446301",
+        "QualityCode": "q_magic",
+        "Title": "Accursed Amulet of Performance",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "92",
+        "LevelReq": 73,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+3 to Curses (Necromancer Only)",
+          "+11 to Minimum Damage"
+        ],
+        "Position": {
+          "x": 3,
           "y": 2
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "1517880358",
+        "QualityCode": "q_magic",
+        "Title": "Silver Ring",
+        "Tag": "Ring",
+        "TextTag": "ring",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "92",
+        "LevelReq": 9,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+73 to Attack Rating"
+        ],
+        "Position": {
+          "x": 2,
+          "y": 2
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "387711196",
+        "QualityCode": "q_magic",
+        "Title": "Cobalt Amulet of Greed",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "95",
+        "LevelReq": 13,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Cold Resist +22%",
+          "29% Extra Gold from Monsters"
+        ],
+        "Position": {
+          "x": 3,
+          "y": 1
         },
         "Size": {
           "invheight": 1,
