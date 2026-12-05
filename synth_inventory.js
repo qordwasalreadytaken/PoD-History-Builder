@@ -12680,5 +12680,41 @@ const synthInventory = [
     "seen_date": "2026-11-09",
     "sockets": [],
     "planner_url": "https://qordwasalreadytaken.github.io/path-of-diablo-planner/index.html?imported=Plague+Bearer%2C0%2Cnone%2Cfcr%3A20%2Cdamage_bonus%3A200%2Cdamage%3A45%2CfDamage_min%3A20%2CfDamage_max%3A240%2Cskill_Nova%3A2%2Cdefense%3A30%2Cstrength%3A15%2Cdexterity%3A15%2CcRes%3A25%2CfRes%3A25%2CpRes%3A45"
+  },
+  {
+    "id": "13fe459d60f7647e74a04f4e21497ff389fda2610926120eb9a56968b0f3919c",
+    "friendly_id": 215,
+    "owner": "KR_GRK",
+    "base_type": "Synthesized Flanged Mace",
+    "title": "Sureshrill Frost",
+    "properties": [
+      "ÿc1Corrupted",
+      "+2 to Paladin Skill Levels",
+      "+3 to Druid Skill Levels",
+      "+153% Enhanced Damage",
+      "Adds 63-120 damage",
+      "+50% Damage to Undead",
+      "Adds 63-112 cold damage",
+      "-24% to Enemy Fire Resistance",
+      "+3 to Holy Bolt (Paladin Only)",
+      "Freezes target +3",
+      "+90 to Life (Based on Character Level)"
+    ],
+    "synthesised_from": [
+      "Todesfaelle Flamme",
+      "Athena's Wrath",
+      "The Redeemer"
+    ],
+    "location": "Equipped",
+    "Quality": "Unique",
+    "QualityCode": "q_unique",
+    "Ethereal": "False",
+    "DamageMinimum": "100",
+    "DamageMaximum": "58",
+    "LevelReq": 39,
+    "SocketCount": "0",
+    "seen_date": "2026-12-05",
+    "sockets": [],
+    "planner_url": "https://qordwasalreadytaken.github.io/path-of-diablo-planner/index.html?imported=Sureshrill+Frost%2C0%2Cnone%2Cskills_paladin%3A2%2Cskills_druid%3A3%2Cdamage_bonus%3A153%2Cdamage%3A120%2Cdamage_vs_undead%3A50%2CcDamage_min%3A63%2CcDamage_max%3A112%2Cenemy_fRes%3A-24%2Cskill_Holy_Bolt%3A3%2Cfreezes_target%3A3%2Clife%3A90"
   }
 ];
