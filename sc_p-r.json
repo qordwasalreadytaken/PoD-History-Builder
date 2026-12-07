@@ -87524,24 +87524,24 @@
       "Vitality": 434,
       "Energy": 15,
       "BaseLife": 1582,
-      "Life": 1970,
+      "Life": 2009,
       "BaseMana": 153,
-      "Mana": 270,
+      "Mana": 348,
       "Gold": 0,
       "Stashed": 11722
     },
     "Bonus": {
-      "Strength": 120,
-      "Dexterity": 70,
+      "Strength": 104,
+      "Dexterity": 75,
       "Vitality": 0,
       "Energy": 0,
-      "FireResistance": 179,
+      "FireResistance": 172,
       "MaximumFireResistance": 0,
-      "ColdResistance": 168,
+      "ColdResistance": 161,
       "MaximumColdResistance": 0,
-      "LightningResistance": 179,
+      "LightningResistance": 172,
       "MaximumLightningResistance": 0,
-      "PoisonResistance": 168,
+      "PoisonResistance": 161,
       "MaximumPoisonResistance": 0,
       "MagicFind": 93,
       "GoldFind": 0,
@@ -87554,8 +87554,8 @@
       "DamageReduction": 8,
       "CooldownReduction": 0,
       "WeaponSetMain": {
-        "Strength": 10,
-        "Dexterity": 5,
+        "Strength": 0,
+        "Dexterity": 10,
         "Vitality": 0,
         "Energy": 0,
         "FireResistance": 8,
@@ -87570,7 +87570,7 @@
         "GoldFind": 0,
         "FasterCastRate": 0,
         "FasterHitRecovery": 0,
-        "IncreasedAttackSpeed": 110,
+        "IncreasedAttackSpeed": 10,
         "CrushingBlow": 0,
         "OpenWounds": 0,
         "DeadlyStrike": 0,
@@ -87980,26 +87980,59 @@
         "Worn": "ring1"
       },
       {
-        "Quality": "Rare",
-        "ID": "1146931298",
-        "QualityCode": "q_rare",
-        "Title": "PlagueRI Finger",
+        "Quality": "Unique",
+        "ID": "3166640607",
+        "QualityCode": "q_unique",
+        "Title": "Valkyrie Wing",
+        "Tag": "Winged Helm",
+        "TextTag": "Winged Helm",
+        "Ethereal": "False",
+        "Enhanced": "True",
+        "Defense": "99",
+        "Durability": "40",
+        "DurabilityMaximum": "40",
+        "ItemLevel": "87",
+        "LevelReq": 44,
+        "SocketCount": "3",
+        "PropertyList": [
+          "\u00ffc1Corrupted",
+          "+2 to Amazon Skill Levels",
+          "+20% Faster Run/Walk",
+          "+20% Faster Hit Recovery",
+          "+198% Enhanced Defense",
+          "+4 to Mana after each Kill",
+          "Socketed (3)"
+        ],
+        "Position": {
+          "x": 1,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 2,
+          "invwidth": 2
+        },
+        "Worn": "helmet"
+      },
+      {
+        "Quality": "Unique",
+        "ID": "3081408719",
+        "QualityCode": "q_unique",
+        "Title": "The Stone of Jordan",
         "Tag": "Ring",
         "TextTag": "ring",
         "Ethereal": "False",
         "Enhanced": "False",
         "AlternateGraphics": "4",
         "ItemLevel": "87",
-        "LevelReq": 66,
+        "LevelReq": 29,
         "SocketCount": "0",
         "PropertyList": [
           "\u00ffc1Corrupted",
+          "+1 to All Skills",
           "+10% Faster Run/Walk",
-          "+48 to Attack Rating",
-          "2% Mana stolen per hit",
-          "+16 to Strength",
-          "Replenish Life 5 per second",
-          "All Resistances +6"
+          "Adds 1-12 Lightning damage",
+          "+20 to Mana",
+          "Increase Maximum Mana 25%"
         ],
         "Position": {
           "x": 7,
@@ -88187,68 +88220,36 @@
         "Worn": "sweapon2"
       },
       {
-        "Quality": "Unique",
-        "ID": "3166640607",
-        "QualityCode": "q_unique",
-        "Title": "Valkyrie Wing",
-        "Tag": "Winged Helm",
-        "TextTag": "Winged Helm",
+        "Quality": "Superior",
+        "ID": "2090532799",
+        "QualityCode": "q_runeword",
+        "Title": "Harmony",
+        "Tag": "Matriarchal Bow",
+        "TextTag": "Matriarchal Bow",
+        "RuneTag": "TirIthSolKo",
         "Ethereal": "False",
         "Enhanced": "True",
-        "Defense": "99",
-        "Durability": "40",
-        "DurabilityMaximum": "40",
-        "ItemLevel": "87",
-        "LevelReq": 44,
-        "SocketCount": "3",
-        "PropertyList": [
-          "\u00ffc1Corrupted",
-          "+2 to Amazon Skill Levels",
-          "+20% Faster Run/Walk",
-          "+20% Faster Hit Recovery",
-          "+198% Enhanced Defense",
-          "+4 to Mana after each Kill",
-          "Socketed (3)"
-        ],
-        "Position": {
-          "x": 1,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 2
-        },
-        "Worn": "helmet"
-      },
-      {
-        "Quality": "Unique",
-        "ID": "2107641431",
-        "QualityCode": "q_unique",
-        "Title": "Windforce",
-        "Tag": "Hydra Bow",
-        "TextTag": "Hydra Bow",
-        "RuneTag": "ShaelShaelShaelShael",
-        "Ethereal": "False",
-        "Enhanced": "True",
-        "DamageMinimum": "35",
-        "DamageMaximum": "238",
-        "ItemLevel": "90",
-        "LevelReq": 73,
+        "DamageMinimum": "81",
+        "DamageMaximum": "178",
+        "ThrowDamageMinimum": "9",
+        "ThrowDamageMaximum": "9",
+        "ItemLevel": "88",
+        "LevelReq": 39,
         "Sockets": [
           {
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Shael Rune",
-            "Tag": "Shael Rune",
-            "TextTag": "Shael Rune",
+            "Title": "Tir Rune",
+            "Tag": "Tir Rune",
+            "TextTag": "Tir Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 29,
+            "LevelReq": 13,
             "SocketCount": "0",
             "PropertyList": [
-              "+20% Increased Attack Speed"
+              "+2 to Mana after each Kill"
             ],
             "Position": {
               "x": 0,
@@ -88264,16 +88265,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Shael Rune",
-            "Tag": "Shael Rune",
-            "TextTag": "Shael Rune",
+            "Title": "Ith Rune",
+            "Tag": "Ith Rune",
+            "TextTag": "Ith Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 29,
+            "LevelReq": 15,
             "SocketCount": "0",
             "PropertyList": [
-              "+20% Increased Attack Speed"
+              "+9 to Maximum Damage"
             ],
             "Position": {
               "x": 1,
@@ -88289,16 +88290,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Shael Rune",
-            "Tag": "Shael Rune",
-            "TextTag": "Shael Rune",
+            "Title": "Sol Rune",
+            "Tag": "Sol Rune",
+            "TextTag": "Sol Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 29,
+            "LevelReq": 27,
             "SocketCount": "0",
             "PropertyList": [
-              "+20% Increased Attack Speed"
+              "+9 to Minimum Damage"
             ],
             "Position": {
               "x": 2,
@@ -88314,16 +88315,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Shael Rune",
-            "Tag": "Shael Rune",
-            "TextTag": "Shael Rune",
+            "Title": "Ko Rune",
+            "Tag": "Ko Rune",
+            "TextTag": "Ko Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 29,
+            "LevelReq": 39,
             "SocketCount": "0",
             "PropertyList": [
-              "+20% Increased Attack Speed"
+              "+10 to Dexterity"
             ],
             "Position": {
               "x": 3,
@@ -88338,15 +88339,21 @@
         ],
         "SocketCount": "4",
         "PropertyList": [
-          "\u00ffc1Corrupted",
-          "+100% Increased Attack Speed",
-          "+250% Enhanced Damage",
-          "+290 to Maximum Damage (Based on Character Level)",
-          "6% Mana stolen per hit",
-          "Knockback",
-          "+10 to Strength",
-          "+5 to Dexterity",
-          "Heal Stamina Plus 30%",
+          "Level 10 Vigor Aura When Equipped",
+          "+3 to Bow and Crossbow Skills (Amazon Only)",
+          "+261% Enhanced Damage",
+          "+9 to Minimum Damage",
+          "+9 to Maximum Damage",
+          "+93 to Attack Rating (Based on Character Level)",
+          "Adds 55-160 Fire damage",
+          "Adds 55-160 Lightning damage",
+          "Adds 55-160 cold damage",
+          "+2 to Valkyrie",
+          "+10 to Dexterity",
+          "Regenerate Mana 20%",
+          "+2 to Mana after each Kill",
+          "+2 to Light Radius",
+          "Level 20 Revive (25/25 Charges)",
           "Socketed (4)"
         ],
         "Position": {
@@ -89004,59 +89011,6 @@
         "Worn": ""
       },
       {
-        "Quality": "Magic",
-        "ID": "1675748293",
-        "QualityCode": "q_magic",
-        "Title": "Shimmering Grand Charm of Thunder",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "88",
-        "LevelReq": 27,
-        "SocketCount": "0",
-        "PropertyList": [
-          "Adds 1-19 Lightning damage",
-          "All Resistances +15"
-        ],
-        "Position": {
-          "x": 1,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "1985766168",
-        "QualityCode": "q_magic",
-        "Title": "Shimmering Grand Charm",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "49",
-        "LevelReq": 27,
-        "SocketCount": "0",
-        "PropertyList": [
-          "All Resistances +15"
-        ],
-        "Position": {
-          "x": 0,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
         "Quality": "Normal",
         "ID": "676333221",
         "QualityCode": "q_runeword",
@@ -89172,36 +89126,88 @@
         "Worn": ""
       },
       {
-        "Quality": "Superior",
-        "ID": "2090532799",
-        "QualityCode": "q_runeword",
-        "Title": "Harmony",
-        "Tag": "Matriarchal Bow",
-        "TextTag": "Matriarchal Bow",
-        "RuneTag": "TirIthSolKo",
+        "Quality": "Magic",
+        "ID": "507787266",
+        "QualityCode": "q_magic",
+        "Title": "Shimmering Grand Charm of Dexterity",
+        "Tag": "Grand Charm",
+        "TextTag": "Charm Large",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "88",
+        "LevelReq": 27,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+5 to Dexterity",
+          "All Resistances +15"
+        ],
+        "Position": {
+          "x": 0,
+          "y": 5
+        },
+        "Size": {
+          "invheight": 3,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3284031037",
+        "QualityCode": "q_magic",
+        "Title": "Shimmering Grand Charm of Vita",
+        "Tag": "Grand Charm",
+        "TextTag": "Charm Large",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "88",
+        "LevelReq": 69,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+37 to Life",
+          "All Resistances +14"
+        ],
+        "Position": {
+          "x": 1,
+          "y": 5
+        },
+        "Size": {
+          "invheight": 3,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Unique",
+        "ID": "2107641431",
+        "QualityCode": "q_unique",
+        "Title": "Windforce",
+        "Tag": "Hydra Bow",
+        "TextTag": "Hydra Bow",
+        "RuneTag": "ShaelShaelShaelShael",
         "Ethereal": "False",
         "Enhanced": "True",
-        "DamageMinimum": "81",
-        "DamageMaximum": "178",
-        "ThrowDamageMinimum": "9",
-        "ThrowDamageMaximum": "9",
-        "ItemLevel": "88",
-        "LevelReq": 39,
+        "DamageMinimum": "35",
+        "DamageMaximum": "238",
+        "ItemLevel": "90",
+        "LevelReq": 73,
         "Sockets": [
           {
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Tir Rune",
-            "Tag": "Tir Rune",
-            "TextTag": "Tir Rune",
+            "Title": "Shael Rune",
+            "Tag": "Shael Rune",
+            "TextTag": "Shael Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 13,
+            "LevelReq": 29,
             "SocketCount": "0",
             "PropertyList": [
-              "+2 to Mana after each Kill"
+              "+20% Increased Attack Speed"
             ],
             "Position": {
               "x": 0,
@@ -89217,16 +89223,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Ith Rune",
-            "Tag": "Ith Rune",
-            "TextTag": "Ith Rune",
+            "Title": "Shael Rune",
+            "Tag": "Shael Rune",
+            "TextTag": "Shael Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 15,
+            "LevelReq": 29,
             "SocketCount": "0",
             "PropertyList": [
-              "+9 to Maximum Damage"
+              "+20% Increased Attack Speed"
             ],
             "Position": {
               "x": 1,
@@ -89242,16 +89248,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Sol Rune",
-            "Tag": "Sol Rune",
-            "TextTag": "Sol Rune",
+            "Title": "Shael Rune",
+            "Tag": "Shael Rune",
+            "TextTag": "Shael Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 27,
+            "LevelReq": 29,
             "SocketCount": "0",
             "PropertyList": [
-              "+9 to Minimum Damage"
+              "+20% Increased Attack Speed"
             ],
             "Position": {
               "x": 2,
@@ -89267,16 +89273,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Ko Rune",
-            "Tag": "Ko Rune",
-            "TextTag": "Ko Rune",
+            "Title": "Shael Rune",
+            "Tag": "Shael Rune",
+            "TextTag": "Shael Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 39,
+            "LevelReq": 29,
             "SocketCount": "0",
             "PropertyList": [
-              "+10 to Dexterity"
+              "+20% Increased Attack Speed"
             ],
             "Position": {
               "x": 3,
@@ -89291,21 +89297,15 @@
         ],
         "SocketCount": "4",
         "PropertyList": [
-          "Level 10 Vigor Aura When Equipped",
-          "+3 to Bow and Crossbow Skills (Amazon Only)",
-          "+261% Enhanced Damage",
-          "+9 to Minimum Damage",
-          "+9 to Maximum Damage",
-          "+93 to Attack Rating (Based on Character Level)",
-          "Adds 55-160 Fire damage",
-          "Adds 55-160 Lightning damage",
-          "Adds 55-160 cold damage",
-          "+2 to Valkyrie",
-          "+10 to Dexterity",
-          "Regenerate Mana 20%",
-          "+2 to Mana after each Kill",
-          "+2 to Light Radius",
-          "Level 20 Revive (25/25 Charges)",
+          "\u00ffc1Corrupted",
+          "+100% Increased Attack Speed",
+          "+250% Enhanced Damage",
+          "+290 to Maximum Damage (Based on Character Level)",
+          "6% Mana stolen per hit",
+          "Knockback",
+          "+10 to Strength",
+          "+5 to Dexterity",
+          "Heal Stamina Plus 30%",
           "Socketed (4)"
         ],
         "Position": {
@@ -286434,24 +286434,24 @@
       "Vitality": 434,
       "Energy": 15,
       "BaseLife": 1582,
-      "Life": 1970,
+      "Life": 2009,
       "BaseMana": 153,
-      "Mana": 270,
+      "Mana": 348,
       "Gold": 0,
       "Stashed": 11722
     },
     "Bonus": {
-      "Strength": 120,
-      "Dexterity": 70,
+      "Strength": 104,
+      "Dexterity": 75,
       "Vitality": 0,
       "Energy": 0,
-      "FireResistance": 179,
+      "FireResistance": 172,
       "MaximumFireResistance": 0,
-      "ColdResistance": 168,
+      "ColdResistance": 161,
       "MaximumColdResistance": 0,
-      "LightningResistance": 179,
+      "LightningResistance": 172,
       "MaximumLightningResistance": 0,
-      "PoisonResistance": 168,
+      "PoisonResistance": 161,
       "MaximumPoisonResistance": 0,
       "MagicFind": 93,
       "GoldFind": 0,
@@ -286464,8 +286464,8 @@
       "DamageReduction": 8,
       "CooldownReduction": 0,
       "WeaponSetMain": {
-        "Strength": 10,
-        "Dexterity": 5,
+        "Strength": 0,
+        "Dexterity": 10,
         "Vitality": 0,
         "Energy": 0,
         "FireResistance": 8,
@@ -286480,7 +286480,7 @@
         "GoldFind": 0,
         "FasterCastRate": 0,
         "FasterHitRecovery": 0,
-        "IncreasedAttackSpeed": 110,
+        "IncreasedAttackSpeed": 10,
         "CrushingBlow": 0,
         "OpenWounds": 0,
         "DeadlyStrike": 0,
@@ -286890,26 +286890,59 @@
         "Worn": "ring1"
       },
       {
-        "Quality": "Rare",
-        "ID": "1146931298",
-        "QualityCode": "q_rare",
-        "Title": "PlagueRI Finger",
+        "Quality": "Unique",
+        "ID": "3166640607",
+        "QualityCode": "q_unique",
+        "Title": "Valkyrie Wing",
+        "Tag": "Winged Helm",
+        "TextTag": "Winged Helm",
+        "Ethereal": "False",
+        "Enhanced": "True",
+        "Defense": "99",
+        "Durability": "40",
+        "DurabilityMaximum": "40",
+        "ItemLevel": "87",
+        "LevelReq": 44,
+        "SocketCount": "3",
+        "PropertyList": [
+          "\u00ffc1Corrupted",
+          "+2 to Amazon Skill Levels",
+          "+20% Faster Run/Walk",
+          "+20% Faster Hit Recovery",
+          "+198% Enhanced Defense",
+          "+4 to Mana after each Kill",
+          "Socketed (3)"
+        ],
+        "Position": {
+          "x": 1,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 2,
+          "invwidth": 2
+        },
+        "Worn": "helmet"
+      },
+      {
+        "Quality": "Unique",
+        "ID": "3081408719",
+        "QualityCode": "q_unique",
+        "Title": "The Stone of Jordan",
         "Tag": "Ring",
         "TextTag": "ring",
         "Ethereal": "False",
         "Enhanced": "False",
         "AlternateGraphics": "4",
         "ItemLevel": "87",
-        "LevelReq": 66,
+        "LevelReq": 29,
         "SocketCount": "0",
         "PropertyList": [
           "\u00ffc1Corrupted",
+          "+1 to All Skills",
           "+10% Faster Run/Walk",
-          "+48 to Attack Rating",
-          "2% Mana stolen per hit",
-          "+16 to Strength",
-          "Replenish Life 5 per second",
-          "All Resistances +6"
+          "Adds 1-12 Lightning damage",
+          "+20 to Mana",
+          "Increase Maximum Mana 25%"
         ],
         "Position": {
           "x": 7,
@@ -287097,68 +287130,36 @@
         "Worn": "sweapon2"
       },
       {
-        "Quality": "Unique",
-        "ID": "3166640607",
-        "QualityCode": "q_unique",
-        "Title": "Valkyrie Wing",
-        "Tag": "Winged Helm",
-        "TextTag": "Winged Helm",
+        "Quality": "Superior",
+        "ID": "2090532799",
+        "QualityCode": "q_runeword",
+        "Title": "Harmony",
+        "Tag": "Matriarchal Bow",
+        "TextTag": "Matriarchal Bow",
+        "RuneTag": "TirIthSolKo",
         "Ethereal": "False",
         "Enhanced": "True",
-        "Defense": "99",
-        "Durability": "40",
-        "DurabilityMaximum": "40",
-        "ItemLevel": "87",
-        "LevelReq": 44,
-        "SocketCount": "3",
-        "PropertyList": [
-          "\u00ffc1Corrupted",
-          "+2 to Amazon Skill Levels",
-          "+20% Faster Run/Walk",
-          "+20% Faster Hit Recovery",
-          "+198% Enhanced Defense",
-          "+4 to Mana after each Kill",
-          "Socketed (3)"
-        ],
-        "Position": {
-          "x": 1,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 2
-        },
-        "Worn": "helmet"
-      },
-      {
-        "Quality": "Unique",
-        "ID": "2107641431",
-        "QualityCode": "q_unique",
-        "Title": "Windforce",
-        "Tag": "Hydra Bow",
-        "TextTag": "Hydra Bow",
-        "RuneTag": "ShaelShaelShaelShael",
-        "Ethereal": "False",
-        "Enhanced": "True",
-        "DamageMinimum": "35",
-        "DamageMaximum": "238",
-        "ItemLevel": "90",
-        "LevelReq": 73,
+        "DamageMinimum": "81",
+        "DamageMaximum": "178",
+        "ThrowDamageMinimum": "9",
+        "ThrowDamageMaximum": "9",
+        "ItemLevel": "88",
+        "LevelReq": 39,
         "Sockets": [
           {
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Shael Rune",
-            "Tag": "Shael Rune",
-            "TextTag": "Shael Rune",
+            "Title": "Tir Rune",
+            "Tag": "Tir Rune",
+            "TextTag": "Tir Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 29,
+            "LevelReq": 13,
             "SocketCount": "0",
             "PropertyList": [
-              "+20% Increased Attack Speed"
+              "+2 to Mana after each Kill"
             ],
             "Position": {
               "x": 0,
@@ -287174,16 +287175,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Shael Rune",
-            "Tag": "Shael Rune",
-            "TextTag": "Shael Rune",
+            "Title": "Ith Rune",
+            "Tag": "Ith Rune",
+            "TextTag": "Ith Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 29,
+            "LevelReq": 15,
             "SocketCount": "0",
             "PropertyList": [
-              "+20% Increased Attack Speed"
+              "+9 to Maximum Damage"
             ],
             "Position": {
               "x": 1,
@@ -287199,16 +287200,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Shael Rune",
-            "Tag": "Shael Rune",
-            "TextTag": "Shael Rune",
+            "Title": "Sol Rune",
+            "Tag": "Sol Rune",
+            "TextTag": "Sol Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 29,
+            "LevelReq": 27,
             "SocketCount": "0",
             "PropertyList": [
-              "+20% Increased Attack Speed"
+              "+9 to Minimum Damage"
             ],
             "Position": {
               "x": 2,
@@ -287224,16 +287225,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Shael Rune",
-            "Tag": "Shael Rune",
-            "TextTag": "Shael Rune",
+            "Title": "Ko Rune",
+            "Tag": "Ko Rune",
+            "TextTag": "Ko Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 29,
+            "LevelReq": 39,
             "SocketCount": "0",
             "PropertyList": [
-              "+20% Increased Attack Speed"
+              "+10 to Dexterity"
             ],
             "Position": {
               "x": 3,
@@ -287248,15 +287249,21 @@
         ],
         "SocketCount": "4",
         "PropertyList": [
-          "\u00ffc1Corrupted",
-          "+100% Increased Attack Speed",
-          "+250% Enhanced Damage",
-          "+290 to Maximum Damage (Based on Character Level)",
-          "6% Mana stolen per hit",
-          "Knockback",
-          "+10 to Strength",
-          "+5 to Dexterity",
-          "Heal Stamina Plus 30%",
+          "Level 10 Vigor Aura When Equipped",
+          "+3 to Bow and Crossbow Skills (Amazon Only)",
+          "+261% Enhanced Damage",
+          "+9 to Minimum Damage",
+          "+9 to Maximum Damage",
+          "+93 to Attack Rating (Based on Character Level)",
+          "Adds 55-160 Fire damage",
+          "Adds 55-160 Lightning damage",
+          "Adds 55-160 cold damage",
+          "+2 to Valkyrie",
+          "+10 to Dexterity",
+          "Regenerate Mana 20%",
+          "+2 to Mana after each Kill",
+          "+2 to Light Radius",
+          "Level 20 Revive (25/25 Charges)",
           "Socketed (4)"
         ],
         "Position": {
@@ -287914,59 +287921,6 @@
         "Worn": ""
       },
       {
-        "Quality": "Magic",
-        "ID": "1675748293",
-        "QualityCode": "q_magic",
-        "Title": "Shimmering Grand Charm of Thunder",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "88",
-        "LevelReq": 27,
-        "SocketCount": "0",
-        "PropertyList": [
-          "Adds 1-19 Lightning damage",
-          "All Resistances +15"
-        ],
-        "Position": {
-          "x": 1,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "1985766168",
-        "QualityCode": "q_magic",
-        "Title": "Shimmering Grand Charm",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "49",
-        "LevelReq": 27,
-        "SocketCount": "0",
-        "PropertyList": [
-          "All Resistances +15"
-        ],
-        "Position": {
-          "x": 0,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
         "Quality": "Normal",
         "ID": "676333221",
         "QualityCode": "q_runeword",
@@ -288082,36 +288036,88 @@
         "Worn": ""
       },
       {
-        "Quality": "Superior",
-        "ID": "2090532799",
-        "QualityCode": "q_runeword",
-        "Title": "Harmony",
-        "Tag": "Matriarchal Bow",
-        "TextTag": "Matriarchal Bow",
-        "RuneTag": "TirIthSolKo",
+        "Quality": "Magic",
+        "ID": "507787266",
+        "QualityCode": "q_magic",
+        "Title": "Shimmering Grand Charm of Dexterity",
+        "Tag": "Grand Charm",
+        "TextTag": "Charm Large",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "88",
+        "LevelReq": 27,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+5 to Dexterity",
+          "All Resistances +15"
+        ],
+        "Position": {
+          "x": 0,
+          "y": 5
+        },
+        "Size": {
+          "invheight": 3,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3284031037",
+        "QualityCode": "q_magic",
+        "Title": "Shimmering Grand Charm of Vita",
+        "Tag": "Grand Charm",
+        "TextTag": "Charm Large",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "88",
+        "LevelReq": 69,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+37 to Life",
+          "All Resistances +14"
+        ],
+        "Position": {
+          "x": 1,
+          "y": 5
+        },
+        "Size": {
+          "invheight": 3,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Unique",
+        "ID": "2107641431",
+        "QualityCode": "q_unique",
+        "Title": "Windforce",
+        "Tag": "Hydra Bow",
+        "TextTag": "Hydra Bow",
+        "RuneTag": "ShaelShaelShaelShael",
         "Ethereal": "False",
         "Enhanced": "True",
-        "DamageMinimum": "81",
-        "DamageMaximum": "178",
-        "ThrowDamageMinimum": "9",
-        "ThrowDamageMaximum": "9",
-        "ItemLevel": "88",
-        "LevelReq": 39,
+        "DamageMinimum": "35",
+        "DamageMaximum": "238",
+        "ItemLevel": "90",
+        "LevelReq": 73,
         "Sockets": [
           {
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Tir Rune",
-            "Tag": "Tir Rune",
-            "TextTag": "Tir Rune",
+            "Title": "Shael Rune",
+            "Tag": "Shael Rune",
+            "TextTag": "Shael Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 13,
+            "LevelReq": 29,
             "SocketCount": "0",
             "PropertyList": [
-              "+2 to Mana after each Kill"
+              "+20% Increased Attack Speed"
             ],
             "Position": {
               "x": 0,
@@ -288127,16 +288133,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Ith Rune",
-            "Tag": "Ith Rune",
-            "TextTag": "Ith Rune",
+            "Title": "Shael Rune",
+            "Tag": "Shael Rune",
+            "TextTag": "Shael Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 15,
+            "LevelReq": 29,
             "SocketCount": "0",
             "PropertyList": [
-              "+9 to Maximum Damage"
+              "+20% Increased Attack Speed"
             ],
             "Position": {
               "x": 1,
@@ -288152,16 +288158,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Sol Rune",
-            "Tag": "Sol Rune",
-            "TextTag": "Sol Rune",
+            "Title": "Shael Rune",
+            "Tag": "Shael Rune",
+            "TextTag": "Shael Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 27,
+            "LevelReq": 29,
             "SocketCount": "0",
             "PropertyList": [
-              "+9 to Minimum Damage"
+              "+20% Increased Attack Speed"
             ],
             "Position": {
               "x": 2,
@@ -288177,16 +288183,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Ko Rune",
-            "Tag": "Ko Rune",
-            "TextTag": "Ko Rune",
+            "Title": "Shael Rune",
+            "Tag": "Shael Rune",
+            "TextTag": "Shael Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 39,
+            "LevelReq": 29,
             "SocketCount": "0",
             "PropertyList": [
-              "+10 to Dexterity"
+              "+20% Increased Attack Speed"
             ],
             "Position": {
               "x": 3,
@@ -288201,21 +288207,15 @@
         ],
         "SocketCount": "4",
         "PropertyList": [
-          "Level 10 Vigor Aura When Equipped",
-          "+3 to Bow and Crossbow Skills (Amazon Only)",
-          "+261% Enhanced Damage",
-          "+9 to Minimum Damage",
-          "+9 to Maximum Damage",
-          "+93 to Attack Rating (Based on Character Level)",
-          "Adds 55-160 Fire damage",
-          "Adds 55-160 Lightning damage",
-          "Adds 55-160 cold damage",
-          "+2 to Valkyrie",
-          "+10 to Dexterity",
-          "Regenerate Mana 20%",
-          "+2 to Mana after each Kill",
-          "+2 to Light Radius",
-          "Level 20 Revive (25/25 Charges)",
+          "\u00ffc1Corrupted",
+          "+100% Increased Attack Speed",
+          "+250% Enhanced Damage",
+          "+290 to Maximum Damage (Based on Character Level)",
+          "6% Mana stolen per hit",
+          "Knockback",
+          "+10 to Strength",
+          "+5 to Dexterity",
+          "Heal Stamina Plus 30%",
           "Socketed (4)"
         ],
         "Position": {
