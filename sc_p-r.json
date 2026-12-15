@@ -87643,14 +87643,14 @@
       "Vitality": 434,
       "Energy": 15,
       "BaseLife": 1582,
-      "Life": 1934,
+      "Life": 1958,
       "BaseMana": 153,
-      "Mana": 310,
-      "Gold": 8121,
-      "Stashed": 1337147
+      "Mana": 270,
+      "Gold": 930000,
+      "Stashed": 2500000
     },
     "Bonus": {
-      "Strength": 25,
+      "Strength": 40,
       "Dexterity": 69,
       "Vitality": 0,
       "Energy": 0,
@@ -87658,38 +87658,38 @@
       "MaximumFireResistance": 0,
       "ColdResistance": 121,
       "MaximumColdResistance": 0,
-      "LightningResistance": 132,
+      "LightningResistance": 150,
       "MaximumLightningResistance": 0,
-      "PoisonResistance": 121,
+      "PoisonResistance": 134,
       "MaximumPoisonResistance": 0,
       "MagicFind": 0,
       "GoldFind": 0,
-      "FasterCastRate": 0,
+      "FasterCastRate": 10,
       "FasterHitRecovery": 32,
       "IncreasedAttackSpeed": 50,
       "CrushingBlow": 0,
       "OpenWounds": 0,
       "DeadlyStrike": 0,
-      "DamageReduction": 0,
+      "DamageReduction": 6,
       "CooldownReduction": 0,
       "WeaponSetMain": {
-        "Strength": 0,
+        "Strength": 8,
         "Dexterity": 0,
-        "Vitality": 24,
+        "Vitality": 0,
         "Energy": 0,
-        "FireResistance": 48,
+        "FireResistance": 8,
         "MaximumFireResistance": 0,
-        "ColdResistance": 48,
+        "ColdResistance": 8,
         "MaximumColdResistance": 0,
-        "LightningResistance": 48,
+        "LightningResistance": 8,
         "MaximumLightningResistance": 0,
-        "PoisonResistance": 48,
+        "PoisonResistance": 8,
         "MaximumPoisonResistance": 0,
         "MagicFind": 0,
         "GoldFind": 0,
         "FasterCastRate": 0,
         "FasterHitRecovery": 0,
-        "IncreasedAttackSpeed": 30,
+        "IncreasedAttackSpeed": 45,
         "CrushingBlow": 0,
         "OpenWounds": 0,
         "DeadlyStrike": 0,
@@ -87950,68 +87950,6 @@
       },
       {
         "Quality": "Unique",
-        "ID": "2219716338",
-        "QualityCode": "q_unique",
-        "Title": "The Stone of Jordan",
-        "Tag": "Ring",
-        "TextTag": "ring",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "0",
-        "ItemLevel": "87",
-        "LevelReq": 29,
-        "SocketCount": "0",
-        "PropertyList": [
-          "\u00ffc1Corrupted",
-          "+1 to All Skills",
-          "Adds 1-12 Lightning damage",
-          "+20 to Mana",
-          "Increase Maximum Mana 25%"
-        ],
-        "Position": {
-          "x": 7,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": "ring2"
-      },
-      {
-        "Quality": "Unique",
-        "ID": "1592731158",
-        "QualityCode": "q_unique",
-        "Title": "The Cat's Eye",
-        "Tag": "Amulet",
-        "TextTag": "amulet",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "87",
-        "LevelReq": 50,
-        "SocketCount": "0",
-        "PropertyList": [
-          "\u00ffc1Corrupted",
-          "+1 to All Skills",
-          "+30% Faster Run/Walk",
-          "+20% Increased Attack Speed",
-          "+100 Defense",
-          "+100 Defense vs. Missile",
-          "+25 to Dexterity"
-        ],
-        "Position": {
-          "x": 2,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": "amulet"
-      },
-      {
-        "Quality": "Unique",
         "ID": "3166640607",
         "QualityCode": "q_unique",
         "Title": "Valkyrie Wing",
@@ -88220,35 +88158,99 @@
         "Worn": "sweapon2"
       },
       {
-        "Quality": "Superior",
-        "ID": "3235227108",
-        "QualityCode": "q_runeword",
-        "Title": "Mist",
-        "Tag": "Matriarchal Bow",
-        "TextTag": "Matriarchal Bow",
-        "RuneTag": "ChamShaelGulThulIth",
+        "Quality": "Rare",
+        "ID": "3126436766",
+        "QualityCode": "q_rare",
+        "Title": "Death Knot",
+        "Tag": "Ring",
+        "TextTag": "ring",
         "Ethereal": "False",
-        "Enhanced": "True",
-        "DamageMinimum": "91",
-        "DamageMaximum": "223",
-        "ThrowDamageMaximum": "9",
+        "Enhanced": "False",
+        "AlternateGraphics": "4",
         "ItemLevel": "88",
-        "LevelReq": 67,
+        "LevelReq": 47,
+        "SocketCount": "0",
+        "PropertyList": [
+          "\u00ffc1Corrupted",
+          "+10% Faster Cast Rate",
+          "6% Life stolen per hit",
+          "+15 to Strength",
+          "+4 to Mana",
+          "Lightning Resist +18%",
+          "Poison Resist +13%",
+          "Physical Damage Taken Reduced by 6%"
+        ],
+        "Position": {
+          "x": 7,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": "ring2"
+      },
+      {
+        "Quality": "Unique",
+        "ID": "1592731158",
+        "QualityCode": "q_unique",
+        "Title": "The Cat's Eye",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "87",
+        "LevelReq": 50,
+        "SocketCount": "0",
+        "PropertyList": [
+          "\u00ffc1Corrupted",
+          "+1 to All Skills",
+          "+30% Faster Run/Walk",
+          "+20% Increased Attack Speed",
+          "+100 Defense",
+          "+100 Defense vs. Missile",
+          "+25 to Dexterity"
+        ],
+        "Position": {
+          "x": 2,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": "amulet"
+      },
+      {
+        "Quality": "Normal",
+        "ID": "676333221",
+        "QualityCode": "q_runeword",
+        "Title": "Edge",
+        "Tag": "Short Bow",
+        "TextTag": "Short Bow",
+        "RuneTag": "TirTalAmn",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "DamageMinimum": "1",
+        "DamageMaximum": "4",
+        "ItemLevel": "5",
+        "LevelReq": 25,
         "Sockets": [
           {
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Cham Rune",
-            "Tag": "Cham Rune",
-            "TextTag": "Cham Rune",
+            "Title": "Tir Rune",
+            "Tag": "Tir Rune",
+            "TextTag": "Tir Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 67,
+            "LevelReq": 13,
             "SocketCount": "0",
             "PropertyList": [
-              "Freezes target +3"
+              "+2 to Mana after each Kill"
             ],
             "Position": {
               "x": 0,
@@ -88264,16 +88266,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Shael Rune",
-            "Tag": "Shael Rune",
-            "TextTag": "Shael Rune",
+            "Title": "Tal Rune",
+            "Tag": "Tal Rune",
+            "TextTag": "Tal Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 29,
+            "LevelReq": 17,
             "SocketCount": "0",
             "PropertyList": [
-              "+20% Increased Attack Speed"
+              "+75 poison damage over 5 seconds"
             ],
             "Position": {
               "x": 1,
@@ -88289,16 +88291,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Gul Rune",
-            "Tag": "Gul Rune",
-            "TextTag": "Gul Rune",
+            "Title": "Amn Rune",
+            "Tag": "Amn Rune",
+            "TextTag": "Amn Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 53,
+            "LevelReq": 25,
             "SocketCount": "0",
             "PropertyList": [
-              "20% Bonus to Attack Rating"
+              "7% Life stolen per hit"
             ],
             "Position": {
               "x": 2,
@@ -88309,81 +88311,28 @@
               "invwidth": 1
             },
             "Worn": ""
-          },
-          {
-            "Quality": "Unknown",
-            "ID": "0",
-            "QualityCode": "",
-            "Title": "Thul Rune",
-            "Tag": "Thul Rune",
-            "TextTag": "Thul Rune",
-            "Ethereal": "False",
-            "Enhanced": "False",
-            "ItemLevel": "0",
-            "LevelReq": 23,
-            "SocketCount": "0",
-            "PropertyList": [
-              "+3 cold damage"
-            ],
-            "Position": {
-              "x": 3,
-              "y": 0
-            },
-            "Size": {
-              "invheight": 1,
-              "invwidth": 1
-            },
-            "Worn": ""
-          },
-          {
-            "Quality": "Unknown",
-            "ID": "0",
-            "QualityCode": "",
-            "Title": "Ith Rune",
-            "Tag": "Ith Rune",
-            "TextTag": "Ith Rune",
-            "Ethereal": "False",
-            "Enhanced": "False",
-            "ItemLevel": "0",
-            "LevelReq": 15,
-            "SocketCount": "0",
-            "PropertyList": [
-              "+9 to Maximum Damage"
-            ],
-            "Position": {
-              "x": 4,
-              "y": 0
-            },
-            "Size": {
-              "invheight": 1,
-              "invwidth": 1
-            },
-            "Worn": ""
           }
         ],
-        "SocketCount": "5",
+        "SocketCount": "3",
         "PropertyList": [
-          "Level 10 Concentration Aura When Equipped",
-          "+3 to All Skills",
-          "+3 to Bow and Crossbow Skills (Amazon Only)",
-          "+20% Increased Attack Speed",
-          "+100% Piercing Attack",
-          "+357% Enhanced Damage",
-          "+9 to Maximum Damage",
-          "20% Bonus to Attack Rating",
-          "+93 to Attack Rating (Based on Character Level)",
-          "+3 cold damage",
-          "Freezes target +3",
-          "+24 to Vitality",
-          "All Resistances +40",
-          "Socketed (5)"
+          "Level 15 Precision Aura When Equipped",
+          "+35% Increased Attack Speed",
+          "+350% Damage to Demons",
+          "+280% Damage to Undead",
+          "+75 poison damage over 5 seconds",
+          "7% Life stolen per hit",
+          "Prevent Monster Heal",
+          "+8 to all Attributes",
+          "+2 to Mana after each Kill",
+          "Reduces all Vendor Prices 15%",
+          "Socketed (3)"
         ],
         "Position": {
           "x": 4,
           "y": 0
         },
         "Size": {
-          "invheight": 4,
+          "invheight": 3,
           "invwidth": 2
         },
         "Worn": "weapon1"
@@ -88515,29 +88464,6 @@
         },
         "Size": {
           "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Normal",
-        "ID": "2082336523",
-        "QualityCode": "q_normal",
-        "Title": "Tome of Identify",
-        "Tag": "Tome of Identify",
-        "TextTag": "Identify Book",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "98",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 1,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
           "invwidth": 1
         },
         "Worn": ""
@@ -89205,34 +89131,35 @@
         "Worn": ""
       },
       {
-        "Quality": "Normal",
-        "ID": "676333221",
+        "Quality": "Superior",
+        "ID": "3235227108",
         "QualityCode": "q_runeword",
-        "Title": "Edge",
-        "Tag": "Short Bow",
-        "TextTag": "Short Bow",
-        "RuneTag": "TirTalAmn",
+        "Title": "Mist",
+        "Tag": "Matriarchal Bow",
+        "TextTag": "Matriarchal Bow",
+        "RuneTag": "ChamShaelGulThulIth",
         "Ethereal": "False",
-        "Enhanced": "False",
-        "DamageMinimum": "1",
-        "DamageMaximum": "4",
-        "ItemLevel": "5",
-        "LevelReq": 25,
+        "Enhanced": "True",
+        "DamageMinimum": "91",
+        "DamageMaximum": "223",
+        "ThrowDamageMaximum": "9",
+        "ItemLevel": "88",
+        "LevelReq": 67,
         "Sockets": [
           {
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Tir Rune",
-            "Tag": "Tir Rune",
-            "TextTag": "Tir Rune",
+            "Title": "Cham Rune",
+            "Tag": "Cham Rune",
+            "TextTag": "Cham Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 13,
+            "LevelReq": 67,
             "SocketCount": "0",
             "PropertyList": [
-              "+2 to Mana after each Kill"
+              "Freezes target +3"
             ],
             "Position": {
               "x": 0,
@@ -89248,16 +89175,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Tal Rune",
-            "Tag": "Tal Rune",
-            "TextTag": "Tal Rune",
+            "Title": "Shael Rune",
+            "Tag": "Shael Rune",
+            "TextTag": "Shael Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 17,
+            "LevelReq": 29,
             "SocketCount": "0",
             "PropertyList": [
-              "+75 poison damage over 5 seconds"
+              "+20% Increased Attack Speed"
             ],
             "Position": {
               "x": 1,
@@ -89273,16 +89200,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Amn Rune",
-            "Tag": "Amn Rune",
-            "TextTag": "Amn Rune",
+            "Title": "Gul Rune",
+            "Tag": "Gul Rune",
+            "TextTag": "Gul Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 25,
+            "LevelReq": 53,
             "SocketCount": "0",
             "PropertyList": [
-              "7% Life stolen per hit"
+              "20% Bonus to Attack Rating"
             ],
             "Position": {
               "x": 2,
@@ -89293,29 +89220,105 @@
               "invwidth": 1
             },
             "Worn": ""
+          },
+          {
+            "Quality": "Unknown",
+            "ID": "0",
+            "QualityCode": "",
+            "Title": "Thul Rune",
+            "Tag": "Thul Rune",
+            "TextTag": "Thul Rune",
+            "Ethereal": "False",
+            "Enhanced": "False",
+            "ItemLevel": "0",
+            "LevelReq": 23,
+            "SocketCount": "0",
+            "PropertyList": [
+              "+3 cold damage"
+            ],
+            "Position": {
+              "x": 3,
+              "y": 0
+            },
+            "Size": {
+              "invheight": 1,
+              "invwidth": 1
+            },
+            "Worn": ""
+          },
+          {
+            "Quality": "Unknown",
+            "ID": "0",
+            "QualityCode": "",
+            "Title": "Ith Rune",
+            "Tag": "Ith Rune",
+            "TextTag": "Ith Rune",
+            "Ethereal": "False",
+            "Enhanced": "False",
+            "ItemLevel": "0",
+            "LevelReq": 15,
+            "SocketCount": "0",
+            "PropertyList": [
+              "+9 to Maximum Damage"
+            ],
+            "Position": {
+              "x": 4,
+              "y": 0
+            },
+            "Size": {
+              "invheight": 1,
+              "invwidth": 1
+            },
+            "Worn": ""
           }
         ],
-        "SocketCount": "3",
+        "SocketCount": "5",
         "PropertyList": [
-          "Level 15 Precision Aura When Equipped",
-          "+35% Increased Attack Speed",
-          "+350% Damage to Demons",
-          "+280% Damage to Undead",
-          "+75 poison damage over 5 seconds",
-          "7% Life stolen per hit",
-          "Prevent Monster Heal",
-          "+8 to all Attributes",
-          "+2 to Mana after each Kill",
-          "Reduces all Vendor Prices 15%",
-          "Socketed (3)"
+          "Level 10 Concentration Aura When Equipped",
+          "+3 to All Skills",
+          "+3 to Bow and Crossbow Skills (Amazon Only)",
+          "+20% Increased Attack Speed",
+          "+100% Piercing Attack",
+          "+357% Enhanced Damage",
+          "+9 to Maximum Damage",
+          "20% Bonus to Attack Rating",
+          "+93 to Attack Rating (Based on Character Level)",
+          "+3 cold damage",
+          "Freezes target +3",
+          "+24 to Vitality",
+          "All Resistances +40",
+          "Socketed (5)"
         ],
         "Position": {
           "x": 6,
           "y": 0
         },
         "Size": {
-          "invheight": 3,
+          "invheight": 4,
           "invwidth": 2
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Normal",
+        "ID": "2082336523",
+        "QualityCode": "q_normal",
+        "Title": "Tome of Identify",
+        "Tag": "Tome of Identify",
+        "TextTag": "Identify Book",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "98",
+        "LevelReq": 0,
+        "SocketCount": "0",
+        "PropertyList": [],
+        "Position": {
+          "x": 1,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 2,
+          "invwidth": 1
         },
         "Worn": ""
       }
@@ -286175,14 +286178,14 @@
       "Vitality": 434,
       "Energy": 15,
       "BaseLife": 1582,
-      "Life": 1934,
+      "Life": 1958,
       "BaseMana": 153,
-      "Mana": 310,
-      "Gold": 8121,
-      "Stashed": 1337147
+      "Mana": 270,
+      "Gold": 930000,
+      "Stashed": 2500000
     },
     "Bonus": {
-      "Strength": 25,
+      "Strength": 40,
       "Dexterity": 69,
       "Vitality": 0,
       "Energy": 0,
@@ -286190,38 +286193,38 @@
       "MaximumFireResistance": 0,
       "ColdResistance": 121,
       "MaximumColdResistance": 0,
-      "LightningResistance": 132,
+      "LightningResistance": 150,
       "MaximumLightningResistance": 0,
-      "PoisonResistance": 121,
+      "PoisonResistance": 134,
       "MaximumPoisonResistance": 0,
       "MagicFind": 0,
       "GoldFind": 0,
-      "FasterCastRate": 0,
+      "FasterCastRate": 10,
       "FasterHitRecovery": 32,
       "IncreasedAttackSpeed": 50,
       "CrushingBlow": 0,
       "OpenWounds": 0,
       "DeadlyStrike": 0,
-      "DamageReduction": 0,
+      "DamageReduction": 6,
       "CooldownReduction": 0,
       "WeaponSetMain": {
-        "Strength": 0,
+        "Strength": 8,
         "Dexterity": 0,
-        "Vitality": 24,
+        "Vitality": 0,
         "Energy": 0,
-        "FireResistance": 48,
+        "FireResistance": 8,
         "MaximumFireResistance": 0,
-        "ColdResistance": 48,
+        "ColdResistance": 8,
         "MaximumColdResistance": 0,
-        "LightningResistance": 48,
+        "LightningResistance": 8,
         "MaximumLightningResistance": 0,
-        "PoisonResistance": 48,
+        "PoisonResistance": 8,
         "MaximumPoisonResistance": 0,
         "MagicFind": 0,
         "GoldFind": 0,
         "FasterCastRate": 0,
         "FasterHitRecovery": 0,
-        "IncreasedAttackSpeed": 30,
+        "IncreasedAttackSpeed": 45,
         "CrushingBlow": 0,
         "OpenWounds": 0,
         "DeadlyStrike": 0,
@@ -286482,68 +286485,6 @@
       },
       {
         "Quality": "Unique",
-        "ID": "2219716338",
-        "QualityCode": "q_unique",
-        "Title": "The Stone of Jordan",
-        "Tag": "Ring",
-        "TextTag": "ring",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "0",
-        "ItemLevel": "87",
-        "LevelReq": 29,
-        "SocketCount": "0",
-        "PropertyList": [
-          "\u00ffc1Corrupted",
-          "+1 to All Skills",
-          "Adds 1-12 Lightning damage",
-          "+20 to Mana",
-          "Increase Maximum Mana 25%"
-        ],
-        "Position": {
-          "x": 7,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": "ring2"
-      },
-      {
-        "Quality": "Unique",
-        "ID": "1592731158",
-        "QualityCode": "q_unique",
-        "Title": "The Cat's Eye",
-        "Tag": "Amulet",
-        "TextTag": "amulet",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "87",
-        "LevelReq": 50,
-        "SocketCount": "0",
-        "PropertyList": [
-          "\u00ffc1Corrupted",
-          "+1 to All Skills",
-          "+30% Faster Run/Walk",
-          "+20% Increased Attack Speed",
-          "+100 Defense",
-          "+100 Defense vs. Missile",
-          "+25 to Dexterity"
-        ],
-        "Position": {
-          "x": 2,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": "amulet"
-      },
-      {
-        "Quality": "Unique",
         "ID": "3166640607",
         "QualityCode": "q_unique",
         "Title": "Valkyrie Wing",
@@ -286752,35 +286693,99 @@
         "Worn": "sweapon2"
       },
       {
-        "Quality": "Superior",
-        "ID": "3235227108",
-        "QualityCode": "q_runeword",
-        "Title": "Mist",
-        "Tag": "Matriarchal Bow",
-        "TextTag": "Matriarchal Bow",
-        "RuneTag": "ChamShaelGulThulIth",
+        "Quality": "Rare",
+        "ID": "3126436766",
+        "QualityCode": "q_rare",
+        "Title": "Death Knot",
+        "Tag": "Ring",
+        "TextTag": "ring",
         "Ethereal": "False",
-        "Enhanced": "True",
-        "DamageMinimum": "91",
-        "DamageMaximum": "223",
-        "ThrowDamageMaximum": "9",
+        "Enhanced": "False",
+        "AlternateGraphics": "4",
         "ItemLevel": "88",
-        "LevelReq": 67,
+        "LevelReq": 47,
+        "SocketCount": "0",
+        "PropertyList": [
+          "\u00ffc1Corrupted",
+          "+10% Faster Cast Rate",
+          "6% Life stolen per hit",
+          "+15 to Strength",
+          "+4 to Mana",
+          "Lightning Resist +18%",
+          "Poison Resist +13%",
+          "Physical Damage Taken Reduced by 6%"
+        ],
+        "Position": {
+          "x": 7,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": "ring2"
+      },
+      {
+        "Quality": "Unique",
+        "ID": "1592731158",
+        "QualityCode": "q_unique",
+        "Title": "The Cat's Eye",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "87",
+        "LevelReq": 50,
+        "SocketCount": "0",
+        "PropertyList": [
+          "\u00ffc1Corrupted",
+          "+1 to All Skills",
+          "+30% Faster Run/Walk",
+          "+20% Increased Attack Speed",
+          "+100 Defense",
+          "+100 Defense vs. Missile",
+          "+25 to Dexterity"
+        ],
+        "Position": {
+          "x": 2,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": "amulet"
+      },
+      {
+        "Quality": "Normal",
+        "ID": "676333221",
+        "QualityCode": "q_runeword",
+        "Title": "Edge",
+        "Tag": "Short Bow",
+        "TextTag": "Short Bow",
+        "RuneTag": "TirTalAmn",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "DamageMinimum": "1",
+        "DamageMaximum": "4",
+        "ItemLevel": "5",
+        "LevelReq": 25,
         "Sockets": [
           {
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Cham Rune",
-            "Tag": "Cham Rune",
-            "TextTag": "Cham Rune",
+            "Title": "Tir Rune",
+            "Tag": "Tir Rune",
+            "TextTag": "Tir Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 67,
+            "LevelReq": 13,
             "SocketCount": "0",
             "PropertyList": [
-              "Freezes target +3"
+              "+2 to Mana after each Kill"
             ],
             "Position": {
               "x": 0,
@@ -286796,16 +286801,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Shael Rune",
-            "Tag": "Shael Rune",
-            "TextTag": "Shael Rune",
+            "Title": "Tal Rune",
+            "Tag": "Tal Rune",
+            "TextTag": "Tal Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 29,
+            "LevelReq": 17,
             "SocketCount": "0",
             "PropertyList": [
-              "+20% Increased Attack Speed"
+              "+75 poison damage over 5 seconds"
             ],
             "Position": {
               "x": 1,
@@ -286821,16 +286826,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Gul Rune",
-            "Tag": "Gul Rune",
-            "TextTag": "Gul Rune",
+            "Title": "Amn Rune",
+            "Tag": "Amn Rune",
+            "TextTag": "Amn Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 53,
+            "LevelReq": 25,
             "SocketCount": "0",
             "PropertyList": [
-              "20% Bonus to Attack Rating"
+              "7% Life stolen per hit"
             ],
             "Position": {
               "x": 2,
@@ -286841,81 +286846,28 @@
               "invwidth": 1
             },
             "Worn": ""
-          },
-          {
-            "Quality": "Unknown",
-            "ID": "0",
-            "QualityCode": "",
-            "Title": "Thul Rune",
-            "Tag": "Thul Rune",
-            "TextTag": "Thul Rune",
-            "Ethereal": "False",
-            "Enhanced": "False",
-            "ItemLevel": "0",
-            "LevelReq": 23,
-            "SocketCount": "0",
-            "PropertyList": [
-              "+3 cold damage"
-            ],
-            "Position": {
-              "x": 3,
-              "y": 0
-            },
-            "Size": {
-              "invheight": 1,
-              "invwidth": 1
-            },
-            "Worn": ""
-          },
-          {
-            "Quality": "Unknown",
-            "ID": "0",
-            "QualityCode": "",
-            "Title": "Ith Rune",
-            "Tag": "Ith Rune",
-            "TextTag": "Ith Rune",
-            "Ethereal": "False",
-            "Enhanced": "False",
-            "ItemLevel": "0",
-            "LevelReq": 15,
-            "SocketCount": "0",
-            "PropertyList": [
-              "+9 to Maximum Damage"
-            ],
-            "Position": {
-              "x": 4,
-              "y": 0
-            },
-            "Size": {
-              "invheight": 1,
-              "invwidth": 1
-            },
-            "Worn": ""
           }
         ],
-        "SocketCount": "5",
+        "SocketCount": "3",
         "PropertyList": [
-          "Level 10 Concentration Aura When Equipped",
-          "+3 to All Skills",
-          "+3 to Bow and Crossbow Skills (Amazon Only)",
-          "+20% Increased Attack Speed",
-          "+100% Piercing Attack",
-          "+357% Enhanced Damage",
-          "+9 to Maximum Damage",
-          "20% Bonus to Attack Rating",
-          "+93 to Attack Rating (Based on Character Level)",
-          "+3 cold damage",
-          "Freezes target +3",
-          "+24 to Vitality",
-          "All Resistances +40",
-          "Socketed (5)"
+          "Level 15 Precision Aura When Equipped",
+          "+35% Increased Attack Speed",
+          "+350% Damage to Demons",
+          "+280% Damage to Undead",
+          "+75 poison damage over 5 seconds",
+          "7% Life stolen per hit",
+          "Prevent Monster Heal",
+          "+8 to all Attributes",
+          "+2 to Mana after each Kill",
+          "Reduces all Vendor Prices 15%",
+          "Socketed (3)"
         ],
         "Position": {
           "x": 4,
           "y": 0
         },
         "Size": {
-          "invheight": 4,
+          "invheight": 3,
           "invwidth": 2
         },
         "Worn": "weapon1"
@@ -287047,29 +286999,6 @@
         },
         "Size": {
           "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Normal",
-        "ID": "2082336523",
-        "QualityCode": "q_normal",
-        "Title": "Tome of Identify",
-        "Tag": "Tome of Identify",
-        "TextTag": "Identify Book",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "98",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 1,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
           "invwidth": 1
         },
         "Worn": ""
@@ -287737,34 +287666,35 @@
         "Worn": ""
       },
       {
-        "Quality": "Normal",
-        "ID": "676333221",
+        "Quality": "Superior",
+        "ID": "3235227108",
         "QualityCode": "q_runeword",
-        "Title": "Edge",
-        "Tag": "Short Bow",
-        "TextTag": "Short Bow",
-        "RuneTag": "TirTalAmn",
+        "Title": "Mist",
+        "Tag": "Matriarchal Bow",
+        "TextTag": "Matriarchal Bow",
+        "RuneTag": "ChamShaelGulThulIth",
         "Ethereal": "False",
-        "Enhanced": "False",
-        "DamageMinimum": "1",
-        "DamageMaximum": "4",
-        "ItemLevel": "5",
-        "LevelReq": 25,
+        "Enhanced": "True",
+        "DamageMinimum": "91",
+        "DamageMaximum": "223",
+        "ThrowDamageMaximum": "9",
+        "ItemLevel": "88",
+        "LevelReq": 67,
         "Sockets": [
           {
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Tir Rune",
-            "Tag": "Tir Rune",
-            "TextTag": "Tir Rune",
+            "Title": "Cham Rune",
+            "Tag": "Cham Rune",
+            "TextTag": "Cham Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 13,
+            "LevelReq": 67,
             "SocketCount": "0",
             "PropertyList": [
-              "+2 to Mana after each Kill"
+              "Freezes target +3"
             ],
             "Position": {
               "x": 0,
@@ -287780,16 +287710,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Tal Rune",
-            "Tag": "Tal Rune",
-            "TextTag": "Tal Rune",
+            "Title": "Shael Rune",
+            "Tag": "Shael Rune",
+            "TextTag": "Shael Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 17,
+            "LevelReq": 29,
             "SocketCount": "0",
             "PropertyList": [
-              "+75 poison damage over 5 seconds"
+              "+20% Increased Attack Speed"
             ],
             "Position": {
               "x": 1,
@@ -287805,16 +287735,16 @@
             "Quality": "Unknown",
             "ID": "0",
             "QualityCode": "",
-            "Title": "Amn Rune",
-            "Tag": "Amn Rune",
-            "TextTag": "Amn Rune",
+            "Title": "Gul Rune",
+            "Tag": "Gul Rune",
+            "TextTag": "Gul Rune",
             "Ethereal": "False",
             "Enhanced": "False",
             "ItemLevel": "0",
-            "LevelReq": 25,
+            "LevelReq": 53,
             "SocketCount": "0",
             "PropertyList": [
-              "7% Life stolen per hit"
+              "20% Bonus to Attack Rating"
             ],
             "Position": {
               "x": 2,
@@ -287825,29 +287755,105 @@
               "invwidth": 1
             },
             "Worn": ""
+          },
+          {
+            "Quality": "Unknown",
+            "ID": "0",
+            "QualityCode": "",
+            "Title": "Thul Rune",
+            "Tag": "Thul Rune",
+            "TextTag": "Thul Rune",
+            "Ethereal": "False",
+            "Enhanced": "False",
+            "ItemLevel": "0",
+            "LevelReq": 23,
+            "SocketCount": "0",
+            "PropertyList": [
+              "+3 cold damage"
+            ],
+            "Position": {
+              "x": 3,
+              "y": 0
+            },
+            "Size": {
+              "invheight": 1,
+              "invwidth": 1
+            },
+            "Worn": ""
+          },
+          {
+            "Quality": "Unknown",
+            "ID": "0",
+            "QualityCode": "",
+            "Title": "Ith Rune",
+            "Tag": "Ith Rune",
+            "TextTag": "Ith Rune",
+            "Ethereal": "False",
+            "Enhanced": "False",
+            "ItemLevel": "0",
+            "LevelReq": 15,
+            "SocketCount": "0",
+            "PropertyList": [
+              "+9 to Maximum Damage"
+            ],
+            "Position": {
+              "x": 4,
+              "y": 0
+            },
+            "Size": {
+              "invheight": 1,
+              "invwidth": 1
+            },
+            "Worn": ""
           }
         ],
-        "SocketCount": "3",
+        "SocketCount": "5",
         "PropertyList": [
-          "Level 15 Precision Aura When Equipped",
-          "+35% Increased Attack Speed",
-          "+350% Damage to Demons",
-          "+280% Damage to Undead",
-          "+75 poison damage over 5 seconds",
-          "7% Life stolen per hit",
-          "Prevent Monster Heal",
-          "+8 to all Attributes",
-          "+2 to Mana after each Kill",
-          "Reduces all Vendor Prices 15%",
-          "Socketed (3)"
+          "Level 10 Concentration Aura When Equipped",
+          "+3 to All Skills",
+          "+3 to Bow and Crossbow Skills (Amazon Only)",
+          "+20% Increased Attack Speed",
+          "+100% Piercing Attack",
+          "+357% Enhanced Damage",
+          "+9 to Maximum Damage",
+          "20% Bonus to Attack Rating",
+          "+93 to Attack Rating (Based on Character Level)",
+          "+3 cold damage",
+          "Freezes target +3",
+          "+24 to Vitality",
+          "All Resistances +40",
+          "Socketed (5)"
         ],
         "Position": {
           "x": 6,
           "y": 0
         },
         "Size": {
-          "invheight": 3,
+          "invheight": 4,
           "invwidth": 2
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Normal",
+        "ID": "2082336523",
+        "QualityCode": "q_normal",
+        "Title": "Tome of Identify",
+        "Tag": "Tome of Identify",
+        "TextTag": "Identify Book",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "98",
+        "LevelReq": 0,
+        "SocketCount": "0",
+        "PropertyList": [],
+        "Position": {
+          "x": 1,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 2,
+          "invwidth": 1
         },
         "Worn": ""
       }
