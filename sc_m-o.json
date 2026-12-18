@@ -15860,7 +15860,7 @@
       "BaseLife": 1679,
       "Life": 1679,
       "BaseMana": 159,
-      "Mana": 159,
+      "Mana": 170,
       "Gold": 0,
       "Stashed": 199447
     },
@@ -16063,6 +16063,41 @@
           "invwidth": 2
         },
         "Worn": "belt"
+      },
+      {
+        "Quality": "Craft",
+        "ID": "956514997",
+        "QualityCode": "q_crafted",
+        "Title": "Stone Crest",
+        "Tag": "Diadem",
+        "TextTag": "Diadem",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "Defense": "50",
+        "Durability": "15",
+        "DurabilityMaximum": "20",
+        "ItemLevel": "97",
+        "LevelReq": 89,
+        "SocketCount": "3",
+        "PropertyList": [
+          "\u00ffc1Corrupted",
+          "+2 to Necromancer Skill Levels",
+          "+20% Faster Run/Walk",
+          "10% Mana stolen per hit",
+          "+11 to Mana",
+          "Regenerate Mana 9%",
+          "Physical Damage Taken Reduced by 3",
+          "Socketed (3)"
+        ],
+        "Position": {
+          "x": 1,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 2,
+          "invwidth": 2
+        },
+        "Worn": "helmet"
       },
       {
         "Quality": "Unique",
@@ -16835,41 +16870,6 @@
         },
         "Size": {
           "invheight": 1,
-          "invwidth": 2
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Craft",
-        "ID": "956514997",
-        "QualityCode": "q_crafted",
-        "Title": "Stone Crest",
-        "Tag": "Diadem",
-        "TextTag": "Diadem",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "Defense": "50",
-        "Durability": "15",
-        "DurabilityMaximum": "20",
-        "ItemLevel": "97",
-        "LevelReq": 89,
-        "SocketCount": "3",
-        "PropertyList": [
-          "\u00ffc1Corrupted",
-          "+2 to Necromancer Skill Levels",
-          "+20% Faster Run/Walk",
-          "10% Mana stolen per hit",
-          "+11 to Mana",
-          "Regenerate Mana 9%",
-          "Physical Damage Taken Reduced by 3",
-          "Socketed (3)"
-        ],
-        "Position": {
-          "x": 0,
-          "y": 4
-        },
-        "Size": {
-          "invheight": 2,
           "invwidth": 2
         },
         "Worn": ""
@@ -228454,7 +228454,7 @@
     "Class": "Amazon",
     "Stats": {
       "Level": 96,
-      "Experience": 2895696026,
+      "Experience": 2897953492,
       "Strength": 67,
       "Dexterity": 240,
       "Vitality": 223,
@@ -228462,9 +228462,9 @@
       "BaseLife": 956,
       "Life": 1225,
       "BaseMana": 157,
-      "Mana": 146,
-      "Gold": 89408,
-      "Stashed": 623977
+      "Mana": 244,
+      "Gold": 135689,
+      "Stashed": 844667
     },
     "Bonus": {
       "Strength": 89,
@@ -229082,7 +229082,7 @@
         "DamageMaximum": "150",
         "ThrowDamageMinimum": "97",
         "ThrowDamageMaximum": "183",
-        "Durability": "58",
+        "Durability": "34",
         "DurabilityMaximum": "100",
         "ItemLevel": "86",
         "LevelReq": 69,
@@ -230684,36 +230684,6 @@
         "Worn": ""
       },
       {
-        "Quality": "Rare",
-        "ID": "1552664088",
-        "QualityCode": "q_rare",
-        "Title": "Stone Eye",
-        "Tag": "Decomposing Settlement Relic",
-        "TextTag": "Decomposing Settlement Relic",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "86",
-        "LevelReq": 80,
-        "SocketCount": "0",
-        "PropertyList": [
-          "Level 14 Redemption Aura When Equipped",
-          "+11% Faster Run/Walk",
-          "Replenish Life 16 per second",
-          "Lightning Resist +50%",
-          "Cold Absorb 3%",
-          "Fire Absorb 1%"
-        ],
-        "Position": {
-          "x": 3,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
         "Quality": "Magic",
         "ID": "394224179",
         "QualityCode": "q_magic",
@@ -230772,22 +230742,54 @@
       },
       {
         "Quality": "Rare",
-        "ID": "1396782363",
+        "ID": "3932070276",
         "QualityCode": "q_rare",
         "Title": "Death Eye",
-        "Tag": "Frigid Plateau Relic",
-        "TextTag": "Frigid Plateau Relic",
+        "Tag": "Decomposing Settlement Relic",
+        "TextTag": "Decomposing Settlement Relic",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "88",
+        "LevelReq": 80,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+15% Faster Run/Walk",
+          "39% Bonus to Attack Rating",
+          "Adds 99-100 cold damage",
+          "Physical Damage Taken Reduced by 50%",
+          "Physical Damage Taken Reduced by 50",
+          "Magic & Elemental Damage Taken Reduced by 52"
+        ],
+        "Position": {
+          "x": 3,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Rare",
+        "ID": "179818638",
+        "QualityCode": "q_rare",
+        "Title": "Raven Eye",
+        "Tag": "Abyssal Furnace Relic",
+        "TextTag": "Abyssal Furnace Relic",
         "Ethereal": "False",
         "Enhanced": "False",
         "ItemLevel": "95",
         "LevelReq": 80,
         "SocketCount": "0",
         "PropertyList": [
-          "25% Chance to cast level 8 Lower Resist on striking",
-          "+107% Increased Attack Speed",
-          "Fire Absorb 45%",
-          "Cannot Be Frozen",
-          "77% Reduced Curse Duration"
+          "15% Chance to cast level 15 Meteor when you Die",
+          "Adds 30-40 Magic damage",
+          "Replenish Life 33 per second",
+          "Fire Resist +50%",
+          "Poison Resist +50%",
+          "Magic Absorb 21%",
+          "Cold Absorb 30%"
         ],
         "Position": {
           "x": 3,
@@ -230800,41 +230802,19 @@
         "Worn": ""
       },
       {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Scroll of Town Portal",
-        "Tag": "Scroll of Town Portal",
-        "TextTag": "Town Portal Scroll",
+        "Quality": "Magic",
+        "ID": "1362525561",
+        "QualityCode": "q_magic",
+        "Title": "Jewel",
+        "Tag": "Jewel",
+        "TextTag": "Jewel",
         "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 2,
-          "y": 4
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Scroll of Town Portal",
-        "Tag": "Scroll of Town Portal",
-        "TextTag": "Town Portal Scroll",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
+        "AlternateGraphics": "1",
+        "ItemLevel": "88",
+        "LevelReq": 6,
+        "PropertyList": [
+          "\u00ffc1Unidentified"
+        ],
         "Position": {
           "x": 3,
           "y": 4
@@ -230847,55 +230827,7 @@
       },
       {
         "Quality": "Magic",
-        "ID": "804273309",
-        "QualityCode": "q_magic",
-        "Title": "Jewel",
-        "Tag": "Jewel",
-        "TextTag": "Jewel",
-        "Ethereal": "False",
-        "AlternateGraphics": "3",
-        "ItemLevel": "88",
-        "LevelReq": 35,
-        "PropertyList": [
-          "\u00ffc1Unidentified"
-        ],
-        "Position": {
-          "x": 1,
-          "y": 4
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Rare",
-        "ID": "3655779468",
-        "QualityCode": "q_rare",
-        "Title": "Ring",
-        "Tag": "Ring",
-        "TextTag": "ring",
-        "Ethereal": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "88",
-        "LevelReq": 43,
-        "PropertyList": [
-          "\u00ffc1Unidentified"
-        ],
-        "Position": {
-          "x": 1,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "1223282399",
+        "ID": "2708624899",
         "QualityCode": "q_magic",
         "Title": "Jewel",
         "Tag": "Jewel",
@@ -230908,54 +230840,8 @@
           "\u00ffc1Unidentified"
         ],
         "Position": {
-          "x": 2,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Rare",
-        "ID": "355509717",
-        "QualityCode": "q_rare",
-        "Title": "Forgotten Desert Relic",
-        "Tag": "Forgotten Desert Relic",
-        "TextTag": "Forgotten Desert Relic",
-        "Ethereal": "False",
-        "ItemLevel": "95",
-        "LevelReq": 80,
-        "PropertyList": [
-          "\u00ffc1Unidentified"
-        ],
-        "Position": {
           "x": 3,
           "y": 3
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Normal",
-        "ID": "3905954265",
-        "QualityCode": "q_normal",
-        "Title": "\u00ffc;Orb of Alteration",
-        "Tag": "\u00ffc;Orb of Alteration",
-        "TextTag": "Map Orb",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "95",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 3,
-          "y": 2
         },
         "Size": {
           "invheight": 1,
@@ -371294,7 +371180,7 @@
       "Vitality": 441,
       "Energy": 15,
       "BaseLife": 1618,
-      "Life": 2034,
+      "Life": 1989,
       "BaseMana": 162,
       "Mana": 250,
       "Gold": 0,
@@ -371305,19 +371191,19 @@
       "Dexterity": 20,
       "Vitality": 20,
       "Energy": 0,
-      "FireResistance": 186,
+      "FireResistance": 135,
       "MaximumFireResistance": 0,
-      "ColdResistance": 175,
+      "ColdResistance": 124,
       "MaximumColdResistance": 0,
-      "LightningResistance": 210,
+      "LightningResistance": 159,
       "MaximumLightningResistance": 10,
-      "PoisonResistance": 175,
+      "PoisonResistance": 124,
       "MaximumPoisonResistance": 0,
       "MagicFind": 113,
       "GoldFind": 0,
       "FasterCastRate": 25,
       "FasterHitRecovery": 58,
-      "IncreasedAttackSpeed": 40,
+      "IncreasedAttackSpeed": 20,
       "CrushingBlow": 0,
       "OpenWounds": 0,
       "DeadlyStrike": 37,
@@ -371874,37 +371760,6 @@
           "invwidth": 1
         },
         "Worn": "amulet"
-      },
-      {
-        "Quality": "Magic",
-        "ID": "2168226199",
-        "QualityCode": "q_magic",
-        "Title": "Lancer's Gauntlets of Alacrity",
-        "Tag": "Gauntlets",
-        "TextTag": "Gaunlets(H)",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "Defense": "15",
-        "Durability": "24",
-        "DurabilityMaximum": "24",
-        "ItemLevel": "99",
-        "LevelReq": 45,
-        "SocketCount": "0",
-        "PropertyList": [
-          "\u00ffc1Corrupted",
-          "+3 to Javelin and Spear Skills (Amazon Only)",
-          "+20% Increased Attack Speed",
-          "All Resistances +6"
-        ],
-        "Position": {
-          "x": 10,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 2
-        },
-        "Worn": "gloves"
       },
       {
         "Quality": "Unique",
@@ -372674,33 +372529,6 @@
         "Worn": ""
       },
       {
-        "Quality": "Magic",
-        "ID": "210673075",
-        "QualityCode": "q_magic",
-        "Title": "Shimmering Grand Charm of Life",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "86",
-        "LevelReq": 27,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+13 to Life",
-          "All Resistances +15"
-        ],
-        "Position": {
-          "x": 5,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
         "Quality": "Normal",
         "ID": "2938210538",
         "QualityCode": "q_normal",
@@ -372802,33 +372630,6 @@
       },
       {
         "Quality": "Magic",
-        "ID": "1805901191",
-        "QualityCode": "q_magic",
-        "Title": "Shimmering Grand Charm of Inertia",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "88",
-        "LevelReq": 27,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+7% Faster Run/Walk",
-          "All Resistances +15"
-        ],
-        "Position": {
-          "x": 6,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
         "ID": "3933467164",
         "QualityCode": "q_magic",
         "Title": "Harpoonist's Grand Charm of Balance",
@@ -372880,128 +372681,9 @@
           "invwidth": 1
         },
         "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "2140958889",
-        "QualityCode": "q_magic",
-        "Title": "Shimmering Grand Charm of Sustenance",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "0",
-        "ItemLevel": "86",
-        "LevelReq": 37,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+30 to Life",
-          "All Resistances +15"
-        ],
-        "Position": {
-          "x": 0,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
       }
     ],
     "MercenaryEquipped": [
-      {
-        "Quality": "Unique",
-        "ID": "2474812156",
-        "QualityCode": "q_unique",
-        "Title": "Steel Shade",
-        "Tag": "Armet",
-        "TextTag": "Armet",
-        "Ethereal": "False",
-        "Enhanced": "True",
-        "Defense": "150",
-        "Durability": "14",
-        "DurabilityMaximum": "24",
-        "ItemLevel": "91",
-        "LevelReq": 62,
-        "Sockets": [
-          {
-            "Quality": "Magic",
-            "ID": "1187722875",
-            "QualityCode": "q_magic",
-            "Title": "Realgar Jewel of Fervor",
-            "Tag": "Jewel",
-            "TextTag": "Jewel",
-            "Ethereal": "False",
-            "Enhanced": "False",
-            "AlternateGraphics": "3",
-            "ItemLevel": "86",
-            "LevelReq": 37,
-            "SocketCount": "0",
-            "PropertyList": [
-              "+15% Increased Attack Speed",
-              "+38% Enhanced Damage"
-            ],
-            "Position": {
-              "x": 0,
-              "y": 0
-            },
-            "Size": {
-              "invheight": 1,
-              "invwidth": 1
-            },
-            "Worn": ""
-          },
-          {
-            "Quality": "Magic",
-            "ID": "4171168055",
-            "QualityCode": "q_magic",
-            "Title": "Realgar Jewel of Fervor",
-            "Tag": "Jewel",
-            "TextTag": "Jewel",
-            "Ethereal": "False",
-            "Enhanced": "False",
-            "AlternateGraphics": "1",
-            "ItemLevel": "86",
-            "LevelReq": 37,
-            "SocketCount": "0",
-            "PropertyList": [
-              "+15% Increased Attack Speed",
-              "+29% Enhanced Damage"
-            ],
-            "Position": {
-              "x": 1,
-              "y": 0
-            },
-            "Size": {
-              "invheight": 1,
-              "invwidth": 1
-            },
-            "Worn": ""
-          }
-        ],
-        "SocketCount": "2",
-        "PropertyList": [
-          "\u00ffc1Corrupted",
-          "+45% Increased Attack Speed",
-          "+53% Enhanced Damage",
-          "7% Mana stolen per hit",
-          "+118% Enhanced Defense",
-          "Replenish Life 11 per second",
-          "+9 Fire Absorb",
-          "+69 Life Gained on Melee Hit",
-          "Socketed (2)"
-        ],
-        "Position": {
-          "x": 1,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 2
-        },
-        "Worn": "helmet"
-      },
       {
         "Quality": "Unique",
         "ID": "1890954305",
@@ -391126,7 +390808,7 @@
       "Vitality": 441,
       "Energy": 15,
       "BaseLife": 1618,
-      "Life": 2034,
+      "Life": 1989,
       "BaseMana": 162,
       "Mana": 250,
       "Gold": 0,
@@ -391137,19 +390819,19 @@
       "Dexterity": 20,
       "Vitality": 20,
       "Energy": 0,
-      "FireResistance": 186,
+      "FireResistance": 135,
       "MaximumFireResistance": 0,
-      "ColdResistance": 175,
+      "ColdResistance": 124,
       "MaximumColdResistance": 0,
-      "LightningResistance": 210,
+      "LightningResistance": 159,
       "MaximumLightningResistance": 10,
-      "PoisonResistance": 175,
+      "PoisonResistance": 124,
       "MaximumPoisonResistance": 0,
       "MagicFind": 113,
       "GoldFind": 0,
       "FasterCastRate": 25,
       "FasterHitRecovery": 58,
-      "IncreasedAttackSpeed": 40,
+      "IncreasedAttackSpeed": 20,
       "CrushingBlow": 0,
       "OpenWounds": 0,
       "DeadlyStrike": 37,
@@ -391706,37 +391388,6 @@
           "invwidth": 1
         },
         "Worn": "amulet"
-      },
-      {
-        "Quality": "Magic",
-        "ID": "2168226199",
-        "QualityCode": "q_magic",
-        "Title": "Lancer's Gauntlets of Alacrity",
-        "Tag": "Gauntlets",
-        "TextTag": "Gaunlets(H)",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "Defense": "15",
-        "Durability": "24",
-        "DurabilityMaximum": "24",
-        "ItemLevel": "99",
-        "LevelReq": 45,
-        "SocketCount": "0",
-        "PropertyList": [
-          "\u00ffc1Corrupted",
-          "+3 to Javelin and Spear Skills (Amazon Only)",
-          "+20% Increased Attack Speed",
-          "All Resistances +6"
-        ],
-        "Position": {
-          "x": 10,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 2
-        },
-        "Worn": "gloves"
       },
       {
         "Quality": "Unique",
@@ -392506,33 +392157,6 @@
         "Worn": ""
       },
       {
-        "Quality": "Magic",
-        "ID": "210673075",
-        "QualityCode": "q_magic",
-        "Title": "Shimmering Grand Charm of Life",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "86",
-        "LevelReq": 27,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+13 to Life",
-          "All Resistances +15"
-        ],
-        "Position": {
-          "x": 5,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
         "Quality": "Normal",
         "ID": "2938210538",
         "QualityCode": "q_normal",
@@ -392634,33 +392258,6 @@
       },
       {
         "Quality": "Magic",
-        "ID": "1805901191",
-        "QualityCode": "q_magic",
-        "Title": "Shimmering Grand Charm of Inertia",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "88",
-        "LevelReq": 27,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+7% Faster Run/Walk",
-          "All Resistances +15"
-        ],
-        "Position": {
-          "x": 6,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
         "ID": "3933467164",
         "QualityCode": "q_magic",
         "Title": "Harpoonist's Grand Charm of Balance",
@@ -392712,128 +392309,9 @@
           "invwidth": 1
         },
         "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "2140958889",
-        "QualityCode": "q_magic",
-        "Title": "Shimmering Grand Charm of Sustenance",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "0",
-        "ItemLevel": "86",
-        "LevelReq": 37,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+30 to Life",
-          "All Resistances +15"
-        ],
-        "Position": {
-          "x": 0,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
       }
     ],
     "MercenaryEquipped": [
-      {
-        "Quality": "Unique",
-        "ID": "2474812156",
-        "QualityCode": "q_unique",
-        "Title": "Steel Shade",
-        "Tag": "Armet",
-        "TextTag": "Armet",
-        "Ethereal": "False",
-        "Enhanced": "True",
-        "Defense": "150",
-        "Durability": "14",
-        "DurabilityMaximum": "24",
-        "ItemLevel": "91",
-        "LevelReq": 62,
-        "Sockets": [
-          {
-            "Quality": "Magic",
-            "ID": "1187722875",
-            "QualityCode": "q_magic",
-            "Title": "Realgar Jewel of Fervor",
-            "Tag": "Jewel",
-            "TextTag": "Jewel",
-            "Ethereal": "False",
-            "Enhanced": "False",
-            "AlternateGraphics": "3",
-            "ItemLevel": "86",
-            "LevelReq": 37,
-            "SocketCount": "0",
-            "PropertyList": [
-              "+15% Increased Attack Speed",
-              "+38% Enhanced Damage"
-            ],
-            "Position": {
-              "x": 0,
-              "y": 0
-            },
-            "Size": {
-              "invheight": 1,
-              "invwidth": 1
-            },
-            "Worn": ""
-          },
-          {
-            "Quality": "Magic",
-            "ID": "4171168055",
-            "QualityCode": "q_magic",
-            "Title": "Realgar Jewel of Fervor",
-            "Tag": "Jewel",
-            "TextTag": "Jewel",
-            "Ethereal": "False",
-            "Enhanced": "False",
-            "AlternateGraphics": "1",
-            "ItemLevel": "86",
-            "LevelReq": 37,
-            "SocketCount": "0",
-            "PropertyList": [
-              "+15% Increased Attack Speed",
-              "+29% Enhanced Damage"
-            ],
-            "Position": {
-              "x": 1,
-              "y": 0
-            },
-            "Size": {
-              "invheight": 1,
-              "invwidth": 1
-            },
-            "Worn": ""
-          }
-        ],
-        "SocketCount": "2",
-        "PropertyList": [
-          "\u00ffc1Corrupted",
-          "+45% Increased Attack Speed",
-          "+53% Enhanced Damage",
-          "7% Mana stolen per hit",
-          "+118% Enhanced Defense",
-          "Replenish Life 11 per second",
-          "+9 Fire Absorb",
-          "+69 Life Gained on Melee Hit",
-          "Socketed (2)"
-        ],
-        "Position": {
-          "x": 1,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 2
-        },
-        "Worn": "helmet"
-      },
       {
         "Quality": "Unique",
         "ID": "1890954305",
@@ -397642,7 +397120,7 @@
       "BaseLife": 1679,
       "Life": 1679,
       "BaseMana": 159,
-      "Mana": 159,
+      "Mana": 170,
       "Gold": 0,
       "Stashed": 199447
     },
@@ -397845,6 +397323,41 @@
           "invwidth": 2
         },
         "Worn": "belt"
+      },
+      {
+        "Quality": "Craft",
+        "ID": "956514997",
+        "QualityCode": "q_crafted",
+        "Title": "Stone Crest",
+        "Tag": "Diadem",
+        "TextTag": "Diadem",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "Defense": "50",
+        "Durability": "15",
+        "DurabilityMaximum": "20",
+        "ItemLevel": "97",
+        "LevelReq": 89,
+        "SocketCount": "3",
+        "PropertyList": [
+          "\u00ffc1Corrupted",
+          "+2 to Necromancer Skill Levels",
+          "+20% Faster Run/Walk",
+          "10% Mana stolen per hit",
+          "+11 to Mana",
+          "Regenerate Mana 9%",
+          "Physical Damage Taken Reduced by 3",
+          "Socketed (3)"
+        ],
+        "Position": {
+          "x": 1,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 2,
+          "invwidth": 2
+        },
+        "Worn": "helmet"
       },
       {
         "Quality": "Unique",
@@ -398617,41 +398130,6 @@
         },
         "Size": {
           "invheight": 1,
-          "invwidth": 2
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Craft",
-        "ID": "956514997",
-        "QualityCode": "q_crafted",
-        "Title": "Stone Crest",
-        "Tag": "Diadem",
-        "TextTag": "Diadem",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "Defense": "50",
-        "Durability": "15",
-        "DurabilityMaximum": "20",
-        "ItemLevel": "97",
-        "LevelReq": 89,
-        "SocketCount": "3",
-        "PropertyList": [
-          "\u00ffc1Corrupted",
-          "+2 to Necromancer Skill Levels",
-          "+20% Faster Run/Walk",
-          "10% Mana stolen per hit",
-          "+11 to Mana",
-          "Regenerate Mana 9%",
-          "Physical Damage Taken Reduced by 3",
-          "Socketed (3)"
-        ],
-        "Position": {
-          "x": 0,
-          "y": 4
-        },
-        "Size": {
-          "invheight": 2,
           "invwidth": 2
         },
         "Worn": ""
@@ -573545,7 +573023,7 @@
     "Class": "Amazon",
     "Stats": {
       "Level": 96,
-      "Experience": 2895696026,
+      "Experience": 2897953492,
       "Strength": 67,
       "Dexterity": 240,
       "Vitality": 223,
@@ -573553,9 +573031,9 @@
       "BaseLife": 956,
       "Life": 1225,
       "BaseMana": 157,
-      "Mana": 146,
-      "Gold": 89408,
-      "Stashed": 623977
+      "Mana": 244,
+      "Gold": 135689,
+      "Stashed": 844667
     },
     "Bonus": {
       "Strength": 89,
@@ -574173,7 +573651,7 @@
         "DamageMaximum": "150",
         "ThrowDamageMinimum": "97",
         "ThrowDamageMaximum": "183",
-        "Durability": "58",
+        "Durability": "34",
         "DurabilityMaximum": "100",
         "ItemLevel": "86",
         "LevelReq": 69,
@@ -575775,36 +575253,6 @@
         "Worn": ""
       },
       {
-        "Quality": "Rare",
-        "ID": "1552664088",
-        "QualityCode": "q_rare",
-        "Title": "Stone Eye",
-        "Tag": "Decomposing Settlement Relic",
-        "TextTag": "Decomposing Settlement Relic",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "86",
-        "LevelReq": 80,
-        "SocketCount": "0",
-        "PropertyList": [
-          "Level 14 Redemption Aura When Equipped",
-          "+11% Faster Run/Walk",
-          "Replenish Life 16 per second",
-          "Lightning Resist +50%",
-          "Cold Absorb 3%",
-          "Fire Absorb 1%"
-        ],
-        "Position": {
-          "x": 3,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
         "Quality": "Magic",
         "ID": "394224179",
         "QualityCode": "q_magic",
@@ -575863,22 +575311,54 @@
       },
       {
         "Quality": "Rare",
-        "ID": "1396782363",
+        "ID": "3932070276",
         "QualityCode": "q_rare",
         "Title": "Death Eye",
-        "Tag": "Frigid Plateau Relic",
-        "TextTag": "Frigid Plateau Relic",
+        "Tag": "Decomposing Settlement Relic",
+        "TextTag": "Decomposing Settlement Relic",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "88",
+        "LevelReq": 80,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+15% Faster Run/Walk",
+          "39% Bonus to Attack Rating",
+          "Adds 99-100 cold damage",
+          "Physical Damage Taken Reduced by 50%",
+          "Physical Damage Taken Reduced by 50",
+          "Magic & Elemental Damage Taken Reduced by 52"
+        ],
+        "Position": {
+          "x": 3,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Rare",
+        "ID": "179818638",
+        "QualityCode": "q_rare",
+        "Title": "Raven Eye",
+        "Tag": "Abyssal Furnace Relic",
+        "TextTag": "Abyssal Furnace Relic",
         "Ethereal": "False",
         "Enhanced": "False",
         "ItemLevel": "95",
         "LevelReq": 80,
         "SocketCount": "0",
         "PropertyList": [
-          "25% Chance to cast level 8 Lower Resist on striking",
-          "+107% Increased Attack Speed",
-          "Fire Absorb 45%",
-          "Cannot Be Frozen",
-          "77% Reduced Curse Duration"
+          "15% Chance to cast level 15 Meteor when you Die",
+          "Adds 30-40 Magic damage",
+          "Replenish Life 33 per second",
+          "Fire Resist +50%",
+          "Poison Resist +50%",
+          "Magic Absorb 21%",
+          "Cold Absorb 30%"
         ],
         "Position": {
           "x": 3,
@@ -575891,41 +575371,19 @@
         "Worn": ""
       },
       {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Scroll of Town Portal",
-        "Tag": "Scroll of Town Portal",
-        "TextTag": "Town Portal Scroll",
+        "Quality": "Magic",
+        "ID": "1362525561",
+        "QualityCode": "q_magic",
+        "Title": "Jewel",
+        "Tag": "Jewel",
+        "TextTag": "Jewel",
         "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 2,
-          "y": 4
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Scroll of Town Portal",
-        "Tag": "Scroll of Town Portal",
-        "TextTag": "Town Portal Scroll",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
+        "AlternateGraphics": "1",
+        "ItemLevel": "88",
+        "LevelReq": 6,
+        "PropertyList": [
+          "\u00ffc1Unidentified"
+        ],
         "Position": {
           "x": 3,
           "y": 4
@@ -575938,55 +575396,7 @@
       },
       {
         "Quality": "Magic",
-        "ID": "804273309",
-        "QualityCode": "q_magic",
-        "Title": "Jewel",
-        "Tag": "Jewel",
-        "TextTag": "Jewel",
-        "Ethereal": "False",
-        "AlternateGraphics": "3",
-        "ItemLevel": "88",
-        "LevelReq": 35,
-        "PropertyList": [
-          "\u00ffc1Unidentified"
-        ],
-        "Position": {
-          "x": 1,
-          "y": 4
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Rare",
-        "ID": "3655779468",
-        "QualityCode": "q_rare",
-        "Title": "Ring",
-        "Tag": "Ring",
-        "TextTag": "ring",
-        "Ethereal": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "88",
-        "LevelReq": 43,
-        "PropertyList": [
-          "\u00ffc1Unidentified"
-        ],
-        "Position": {
-          "x": 1,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "1223282399",
+        "ID": "2708624899",
         "QualityCode": "q_magic",
         "Title": "Jewel",
         "Tag": "Jewel",
@@ -575999,54 +575409,8 @@
           "\u00ffc1Unidentified"
         ],
         "Position": {
-          "x": 2,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Rare",
-        "ID": "355509717",
-        "QualityCode": "q_rare",
-        "Title": "Forgotten Desert Relic",
-        "Tag": "Forgotten Desert Relic",
-        "TextTag": "Forgotten Desert Relic",
-        "Ethereal": "False",
-        "ItemLevel": "95",
-        "LevelReq": 80,
-        "PropertyList": [
-          "\u00ffc1Unidentified"
-        ],
-        "Position": {
           "x": 3,
           "y": 3
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Normal",
-        "ID": "3905954265",
-        "QualityCode": "q_normal",
-        "Title": "\u00ffc;Orb of Alteration",
-        "Tag": "\u00ffc;Orb of Alteration",
-        "TextTag": "Map Orb",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "95",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 3,
-          "y": 2
         },
         "Size": {
           "invheight": 1,
