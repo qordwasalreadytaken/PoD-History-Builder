@@ -252194,7 +252194,7 @@
     "Class": "Amazon",
     "Stats": {
       "Level": 90,
-      "Experience": 1682423733,
+      "Experience": 1682536059,
       "Strength": 95,
       "Dexterity": 90,
       "Vitality": 325,
@@ -252203,7 +252203,7 @@
       "Life": 1529,
       "BaseMana": 148,
       "Mana": 175,
-      "Gold": 2171,
+      "Gold": 7074,
       "Stashed": 1047393
     },
     "Bonus": {
@@ -252230,15 +252230,15 @@
       "DamageReduction": 0,
       "CooldownReduction": 0,
       "WeaponSetMain": {
-        "Strength": 20,
+        "Strength": 50,
         "Dexterity": 20,
         "Vitality": 0,
         "Energy": 0,
         "FireResistance": 0,
         "MaximumFireResistance": 0,
-        "ColdResistance": 0,
+        "ColdResistance": 60,
         "MaximumColdResistance": 0,
-        "LightningResistance": 0,
+        "LightningResistance": 25,
         "MaximumLightningResistance": 0,
         "PoisonResistance": 0,
         "MaximumPoisonResistance": 0,
@@ -252250,7 +252250,7 @@
         "CrushingBlow": 0,
         "OpenWounds": 0,
         "DeadlyStrike": 0,
-        "DamageReduction": 0,
+        "DamageReduction": 30,
         "CooldownReduction": 0
       },
       "WeaponSetOffhand": {
@@ -252688,6 +252688,44 @@
           "invwidth": 1
         },
         "Worn": "weapon1"
+      },
+      {
+        "Quality": "Unique",
+        "ID": "2896185165",
+        "QualityCode": "q_unique",
+        "Title": "Stormshield",
+        "Tag": "Monarch",
+        "TextTag": "Monarch",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "Block": "72",
+        "Defense": "136",
+        "Durability": "67",
+        "DurabilityMaximum": "86",
+        "ItemLevel": "90",
+        "LevelReq": 73,
+        "SocketCount": "0",
+        "PropertyList": [
+          "\u00ffc1Corrupted",
+          "Indestructible",
+          "+35% Faster Block Rate",
+          "25% Increased Chance of Blocking",
+          "+337 Defense (Based on Character Level)",
+          "+30 to Strength",
+          "Cold Resist +60%",
+          "Lightning Resist +25%",
+          "Physical Damage Taken Reduced by 30%",
+          "Attacker Takes Lightning Damage of 10"
+        ],
+        "Position": {
+          "x": 5,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 3,
+          "invwidth": 2
+        },
+        "Worn": "weapon2"
       }
     ],
     "Inventory": [
@@ -252836,59 +252874,6 @@
         "Position": {
           "x": 7,
           "y": 5
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "2366671515",
-        "QualityCode": "q_magic",
-        "Title": "Lapis Small Charm of Dexterity",
-        "Tag": "Small Charm",
-        "TextTag": "Charm Small",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "23",
-        "LevelReq": 10,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+1 to Dexterity",
-          "Cold Resist +7%"
-        ],
-        "Position": {
-          "x": 7,
-          "y": 6
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "710085018",
-        "QualityCode": "q_magic",
-        "Title": "Viridian Small Charm",
-        "Tag": "Small Charm",
-        "TextTag": "Charm Small",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "24",
-        "LevelReq": 10,
-        "SocketCount": "0",
-        "PropertyList": [
-          "Poison Resist +7%"
-        ],
-        "Position": {
-          "x": 7,
-          "y": 8
         },
         "Size": {
           "invheight": 1,
@@ -253293,33 +253278,6 @@
       },
       {
         "Quality": "Magic",
-        "ID": "2425840193",
-        "QualityCode": "q_magic",
-        "Title": "Russet Small Charm of Flame",
-        "Tag": "Small Charm",
-        "TextTag": "Charm Small",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "54",
-        "LevelReq": 10,
-        "SocketCount": "0",
-        "PropertyList": [
-          "Adds 1-2 Fire damage",
-          "Fire Resist +7%"
-        ],
-        "Position": {
-          "x": 9,
-          "y": 1
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
         "ID": "2401822923",
         "QualityCode": "q_magic",
         "Title": "Coral Small Charm of Fortune",
@@ -253393,33 +253351,6 @@
         },
         "Size": {
           "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "3246522838",
-        "QualityCode": "q_magic",
-        "Title": "Harpoonist's Grand Charm of Life",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "0",
-        "ItemLevel": "69",
-        "LevelReq": 42,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+1 to Javelin and Spear Skills (Amazon Only)",
-          "+11 to Life"
-        ],
-        "Position": {
-          "x": 2,
-          "y": 6
-        },
-        "Size": {
-          "invheight": 3,
           "invwidth": 1
         },
         "Worn": ""
@@ -253502,6 +253433,139 @@
         },
         "Size": {
           "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2425840193",
+        "QualityCode": "q_magic",
+        "Title": "Russet Small Charm of Flame",
+        "Tag": "Small Charm",
+        "TextTag": "Charm Small",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "54",
+        "LevelReq": 10,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Adds 1-2 Fire damage",
+          "Fire Resist +7%"
+        ],
+        "Position": {
+          "x": 9,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2366671515",
+        "QualityCode": "q_magic",
+        "Title": "Lapis Small Charm of Dexterity",
+        "Tag": "Small Charm",
+        "TextTag": "Charm Small",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "23",
+        "LevelReq": 10,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+1 to Dexterity",
+          "Cold Resist +7%"
+        ],
+        "Position": {
+          "x": 2,
+          "y": 5
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3246522838",
+        "QualityCode": "q_magic",
+        "Title": "Harpoonist's Grand Charm of Life",
+        "Tag": "Grand Charm",
+        "TextTag": "Charm Large",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "69",
+        "LevelReq": 42,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+1 to Javelin and Spear Skills (Amazon Only)",
+          "+11 to Life"
+        ],
+        "Position": {
+          "x": 7,
+          "y": 6
+        },
+        "Size": {
+          "invheight": 3,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "710085018",
+        "QualityCode": "q_magic",
+        "Title": "Viridian Small Charm",
+        "Tag": "Small Charm",
+        "TextTag": "Charm Small",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "24",
+        "LevelReq": 10,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Poison Resist +7%"
+        ],
+        "Position": {
+          "x": 2,
+          "y": 8
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "429843500",
+        "QualityCode": "q_magic",
+        "Title": "Grand Charm of the Glacier",
+        "Tag": "Grand Charm",
+        "TextTag": "Charm Large",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "84",
+        "LevelReq": 11,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Adds 3-5 cold damage"
+        ],
+        "Position": {
+          "x": 3,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 3,
           "invwidth": 1
         },
         "Worn": ""
@@ -371368,8 +371432,8 @@
       "Life": 2034,
       "BaseMana": 162,
       "Mana": 250,
-      "Gold": 32643,
-      "Stashed": 210695
+      "Gold": 1137,
+      "Stashed": 244615
     },
     "Bonus": {
       "Strength": 126,
@@ -372121,7 +372185,7 @@
         "DamageMaximum": "162",
         "ThrowDamageMinimum": "105",
         "ThrowDamageMaximum": "198",
-        "Durability": "99",
+        "Durability": "98",
         "DurabilityMaximum": "100",
         "ItemLevel": "85",
         "LevelReq": 69,
@@ -391200,8 +391264,8 @@
       "Life": 2034,
       "BaseMana": 162,
       "Mana": 250,
-      "Gold": 32643,
-      "Stashed": 210695
+      "Gold": 1137,
+      "Stashed": 244615
     },
     "Bonus": {
       "Strength": 126,
@@ -391953,7 +392017,7 @@
         "DamageMaximum": "162",
         "ThrowDamageMinimum": "105",
         "ThrowDamageMaximum": "198",
-        "Durability": "99",
+        "Durability": "98",
         "DurabilityMaximum": "100",
         "ItemLevel": "85",
         "LevelReq": 69,
@@ -587743,7 +587807,7 @@
     "Class": "Amazon",
     "Stats": {
       "Level": 90,
-      "Experience": 1682423733,
+      "Experience": 1682536059,
       "Strength": 95,
       "Dexterity": 90,
       "Vitality": 325,
@@ -587752,7 +587816,7 @@
       "Life": 1529,
       "BaseMana": 148,
       "Mana": 175,
-      "Gold": 2171,
+      "Gold": 7074,
       "Stashed": 1047393
     },
     "Bonus": {
@@ -587779,15 +587843,15 @@
       "DamageReduction": 0,
       "CooldownReduction": 0,
       "WeaponSetMain": {
-        "Strength": 20,
+        "Strength": 50,
         "Dexterity": 20,
         "Vitality": 0,
         "Energy": 0,
         "FireResistance": 0,
         "MaximumFireResistance": 0,
-        "ColdResistance": 0,
+        "ColdResistance": 60,
         "MaximumColdResistance": 0,
-        "LightningResistance": 0,
+        "LightningResistance": 25,
         "MaximumLightningResistance": 0,
         "PoisonResistance": 0,
         "MaximumPoisonResistance": 0,
@@ -587799,7 +587863,7 @@
         "CrushingBlow": 0,
         "OpenWounds": 0,
         "DeadlyStrike": 0,
-        "DamageReduction": 0,
+        "DamageReduction": 30,
         "CooldownReduction": 0
       },
       "WeaponSetOffhand": {
@@ -588237,6 +588301,44 @@
           "invwidth": 1
         },
         "Worn": "weapon1"
+      },
+      {
+        "Quality": "Unique",
+        "ID": "2896185165",
+        "QualityCode": "q_unique",
+        "Title": "Stormshield",
+        "Tag": "Monarch",
+        "TextTag": "Monarch",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "Block": "72",
+        "Defense": "136",
+        "Durability": "67",
+        "DurabilityMaximum": "86",
+        "ItemLevel": "90",
+        "LevelReq": 73,
+        "SocketCount": "0",
+        "PropertyList": [
+          "\u00ffc1Corrupted",
+          "Indestructible",
+          "+35% Faster Block Rate",
+          "25% Increased Chance of Blocking",
+          "+337 Defense (Based on Character Level)",
+          "+30 to Strength",
+          "Cold Resist +60%",
+          "Lightning Resist +25%",
+          "Physical Damage Taken Reduced by 30%",
+          "Attacker Takes Lightning Damage of 10"
+        ],
+        "Position": {
+          "x": 5,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 3,
+          "invwidth": 2
+        },
+        "Worn": "weapon2"
       }
     ],
     "Inventory": [
@@ -588385,59 +588487,6 @@
         "Position": {
           "x": 7,
           "y": 5
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "2366671515",
-        "QualityCode": "q_magic",
-        "Title": "Lapis Small Charm of Dexterity",
-        "Tag": "Small Charm",
-        "TextTag": "Charm Small",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "23",
-        "LevelReq": 10,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+1 to Dexterity",
-          "Cold Resist +7%"
-        ],
-        "Position": {
-          "x": 7,
-          "y": 6
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "710085018",
-        "QualityCode": "q_magic",
-        "Title": "Viridian Small Charm",
-        "Tag": "Small Charm",
-        "TextTag": "Charm Small",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "24",
-        "LevelReq": 10,
-        "SocketCount": "0",
-        "PropertyList": [
-          "Poison Resist +7%"
-        ],
-        "Position": {
-          "x": 7,
-          "y": 8
         },
         "Size": {
           "invheight": 1,
@@ -588842,33 +588891,6 @@
       },
       {
         "Quality": "Magic",
-        "ID": "2425840193",
-        "QualityCode": "q_magic",
-        "Title": "Russet Small Charm of Flame",
-        "Tag": "Small Charm",
-        "TextTag": "Charm Small",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "54",
-        "LevelReq": 10,
-        "SocketCount": "0",
-        "PropertyList": [
-          "Adds 1-2 Fire damage",
-          "Fire Resist +7%"
-        ],
-        "Position": {
-          "x": 9,
-          "y": 1
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
         "ID": "2401822923",
         "QualityCode": "q_magic",
         "Title": "Coral Small Charm of Fortune",
@@ -588942,33 +588964,6 @@
         },
         "Size": {
           "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "3246522838",
-        "QualityCode": "q_magic",
-        "Title": "Harpoonist's Grand Charm of Life",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "0",
-        "ItemLevel": "69",
-        "LevelReq": 42,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+1 to Javelin and Spear Skills (Amazon Only)",
-          "+11 to Life"
-        ],
-        "Position": {
-          "x": 2,
-          "y": 6
-        },
-        "Size": {
-          "invheight": 3,
           "invwidth": 1
         },
         "Worn": ""
@@ -589051,6 +589046,139 @@
         },
         "Size": {
           "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2425840193",
+        "QualityCode": "q_magic",
+        "Title": "Russet Small Charm of Flame",
+        "Tag": "Small Charm",
+        "TextTag": "Charm Small",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "54",
+        "LevelReq": 10,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Adds 1-2 Fire damage",
+          "Fire Resist +7%"
+        ],
+        "Position": {
+          "x": 9,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2366671515",
+        "QualityCode": "q_magic",
+        "Title": "Lapis Small Charm of Dexterity",
+        "Tag": "Small Charm",
+        "TextTag": "Charm Small",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "23",
+        "LevelReq": 10,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+1 to Dexterity",
+          "Cold Resist +7%"
+        ],
+        "Position": {
+          "x": 2,
+          "y": 5
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3246522838",
+        "QualityCode": "q_magic",
+        "Title": "Harpoonist's Grand Charm of Life",
+        "Tag": "Grand Charm",
+        "TextTag": "Charm Large",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "69",
+        "LevelReq": 42,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+1 to Javelin and Spear Skills (Amazon Only)",
+          "+11 to Life"
+        ],
+        "Position": {
+          "x": 7,
+          "y": 6
+        },
+        "Size": {
+          "invheight": 3,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "710085018",
+        "QualityCode": "q_magic",
+        "Title": "Viridian Small Charm",
+        "Tag": "Small Charm",
+        "TextTag": "Charm Small",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "24",
+        "LevelReq": 10,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Poison Resist +7%"
+        ],
+        "Position": {
+          "x": 2,
+          "y": 8
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "429843500",
+        "QualityCode": "q_magic",
+        "Title": "Grand Charm of the Glacier",
+        "Tag": "Grand Charm",
+        "TextTag": "Charm Large",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "84",
+        "LevelReq": 11,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Adds 3-5 cold damage"
+        ],
+        "Position": {
+          "x": 3,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 3,
           "invwidth": 1
         },
         "Worn": ""
