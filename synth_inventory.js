@@ -12716,5 +12716,75 @@ const synthInventory = [
     "seen_date": "2026-12-05",
     "sockets": [],
     "planner_url": "https://qordwasalreadytaken.github.io/path-of-diablo-planner/index.html?imported=Sureshrill+Frost%2C0%2Cnone%2Cskills_paladin%3A2%2Cskills_druid%3A3%2Cdamage_bonus%3A153%2Cdamage%3A120%2Cdamage_vs_undead%3A50%2CcDamage_min%3A63%2CcDamage_max%3A112%2Cenemy_fRes%3A-24%2Cskill_Holy_Bolt%3A3%2Cfreezes_target%3A3%2Clife%3A90"
+  },
+  {
+    "id": "45e34135a7dd6ea9fcefb50b3a7a314fd5daf353fac2d2524e07913ca55386bf",
+    "friendly_id": 216,
+    "owner": "Precisely",
+    "base_type": "Synthesized Crusader Bow",
+    "title": "Wizendraw",
+    "properties": [
+      "ÿc1Corrupted",
+      "+50% Increased Attack Speed",
+      "+285% Enhanced Damage",
+      "35% Bonus to Attack Rating",
+      "+232% Damage to Undead (Based on Character Level)",
+      "+465 to Attack Rating against Undead (Based on Character Level)",
+      "8% Mana stolen per hit",
+      "-30% to Enemy Cold Resistance",
+      "+2 to Holy Freeze (Paladin Only)",
+      "Cold Resist +26%",
+      "Socketed (5)"
+    ],
+    "synthesised_from": [
+      "Boneslayer Blade",
+      "Zakarum's Hand"
+    ],
+    "location": "Inventory",
+    "Quality": "Unique",
+    "QualityCode": "q_unique",
+    "Ethereal": "False",
+    "DamageMinimum": "57",
+    "DamageMaximum": "242",
+    "LevelReq": 69,
+    "SocketCount": "5",
+    "seen_date": "2026-12-24",
+    "sockets": [],
+    "planner_url": "https://qordwasalreadytaken.github.io/path-of-diablo-planner/index.html?imported=Wizendraw%2C0%2Cnone%2Cias%3A50%2Cdamage_bonus%3A285%2Car_bonus%3A35%2Cdamage_vs_undead%3A232%2Car%3A465%2Cmana_leech%3A8%2Cenemy_cRes%3A-30%2Cskill_Holy_Freeze%3A2%2CcRes%3A26%2Csockets%3A5"
+  },
+  {
+    "id": "e369f7e44bb903a35da9dceacc7f46f161d53a25466acdfa9b1ec1cef909fcc2",
+    "friendly_id": 217,
+    "owner": "Precisely",
+    "base_type": "Synthesized Crusader Bow",
+    "title": "Wizendraw",
+    "properties": [
+      "ÿc1Corrupted",
+      "+51% Increased Attack Speed",
+      "+414% Enhanced Damage",
+      "+102% Damage to Undead",
+      "-27% to Enemy Cold Resistance",
+      "+15 to Energy",
+      "Replenish Life 12 per second",
+      "+30 to Mana",
+      "Cold Resist +26%",
+      "+2 to Light Radius"
+    ],
+    "synthesised_from": [
+      "Culwen's Point",
+      "Cloudcrack",
+      "Goldstrike Arch"
+    ],
+    "location": "Inventory",
+    "Quality": "Unique",
+    "QualityCode": "q_unique",
+    "Ethereal": "False",
+    "DamageMinimum": "77",
+    "DamageMaximum": "323",
+    "LevelReq": 69,
+    "SocketCount": "0",
+    "seen_date": "2026-12-24",
+    "sockets": [],
+    "planner_url": "https://qordwasalreadytaken.github.io/path-of-diablo-planner/index.html?imported=Wizendraw%2C0%2Cnone%2Cias%3A51%2Cdamage_bonus%3A414%2Cdamage_vs_undead%3A102%2Cenemy_cRes%3A-27%2Cenergy%3A15%2Clife_replenish%3A12%2Cmana%3A30%2CcRes%3A26%2Clight_radius%3A2"
   }
 ];
