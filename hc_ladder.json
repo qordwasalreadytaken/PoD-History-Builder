@@ -698398,9 +698398,9 @@
       "Vitality": 286,
       "Energy": 35,
       "BaseLife": 742,
-      "Life": 1128,
+      "Life": 1067,
       "BaseMana": 155,
-      "Mana": 278,
+      "Mana": 254,
       "Gold": 6070,
       "Stashed": 260837
     },
@@ -1518766,7 +1518766,7 @@
       "DamageReduction": 0,
       "CooldownReduction": 0,
       "WeaponSetMain": {
-        "Strength": 6,
+        "Strength": 0,
         "Dexterity": 0,
         "Vitality": 0,
         "Energy": 0,
@@ -1518776,7 +1518776,7 @@
         "MaximumColdResistance": 0,
         "LightningResistance": 0,
         "MaximumLightningResistance": 0,
-        "PoisonResistance": 45,
+        "PoisonResistance": 0,
         "MaximumPoisonResistance": 0,
         "MagicFind": 0,
         "GoldFind": 0,
@@ -1518790,7 +1518790,7 @@
         "CooldownReduction": 0
       },
       "WeaponSetOffhand": {
-        "Strength": 0,
+        "Strength": 6,
         "Dexterity": 0,
         "Vitality": 0,
         "Energy": 0,
@@ -1518800,7 +1518800,7 @@
         "MaximumColdResistance": 0,
         "LightningResistance": 0,
         "MaximumLightningResistance": 0,
-        "PoisonResistance": 0,
+        "PoisonResistance": 45,
         "MaximumPoisonResistance": 0,
         "MagicFind": 0,
         "GoldFind": 0,
@@ -1519146,37 +1519146,6 @@
         "Worn": "amulet"
       },
       {
-        "Quality": "Magic",
-        "ID": "3149537977",
-        "QualityCode": "q_magic",
-        "Title": "Gnarled Staff of Teleportation",
-        "Tag": "Gnarled Staff",
-        "TextTag": "Gnarled Staff",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "DamageMinimum": "4",
-        "DamageMaximum": "12",
-        "Durability": "159",
-        "DurabilityMaximum": "159",
-        "ItemLevel": "35",
-        "LevelReq": 24,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+50% Damage to Undead",
-          "+2 to Glacial Spike (Sorceress Only)",
-          "Level 1 Teleport (33/33 Charges)"
-        ],
-        "Position": {
-          "x": 11,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 4,
-          "invwidth": 1
-        },
-        "Worn": "sweapon1"
-      },
-      {
         "Quality": "Unique",
         "ID": "242181872",
         "QualityCode": "q_unique",
@@ -1519238,12 +1519207,43 @@
           "Socketed (1)"
         ],
         "Position": {
-          "x": 4,
+          "x": 11,
           "y": 0
         },
         "Size": {
           "invheight": 3,
           "invwidth": 2
+        },
+        "Worn": "sweapon1"
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3149537977",
+        "QualityCode": "q_magic",
+        "Title": "Gnarled Staff of Teleportation",
+        "Tag": "Gnarled Staff",
+        "TextTag": "Gnarled Staff",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "DamageMinimum": "4",
+        "DamageMaximum": "12",
+        "Durability": "159",
+        "DurabilityMaximum": "159",
+        "ItemLevel": "35",
+        "LevelReq": 24,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+50% Damage to Undead",
+          "+2 to Glacial Spike (Sorceress Only)",
+          "Level 1 Teleport (33/33 Charges)"
+        ],
+        "Position": {
+          "x": 4,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 4,
+          "invwidth": 1
         },
         "Worn": "weapon1"
       }
